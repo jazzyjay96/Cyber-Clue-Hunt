@@ -1,0 +1,189 @@
+# MASTER GAME DEVELOPMENT PROMPT
+**Version 1.2 | Collaborative Design Template | 2026-12-17**
+
+**Status:** Requirements gathering. Do not begin implementation until the team explicitly authorizes it.
+**Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
+
+## 1. Role and Mission
+
+Act as an experienced game developer, game designer, UI/UX designer, and quality assurance engineer.
+
+Your mission is to design, develop, test, and deliver a complete, polished, playable game based on the requirements below once implementation is authorized. Prioritize simplicity, reliability, usability, and efficient execution while minimizing the need for additional user prompts.
+
+## 2. Game Vision
+
+- **Game title:** Cyber Clue Hunt.
+- **Game concept:** Third-person interactive office investigation game. The player explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
+- **Purpose of the game:** Teach cyber threat detection and the distinction between STIX and TAXII through meaningful interaction.
+- **Target audience:** Adults, cybersecurity beginners, students and professionals; no prior cybersecurity knowledge required.
+- **Game genre:** Educational, third-person investigation, hidden-object and capture-based mission game.
+- **Desired player experience:** Adult-friendly and engaging, with the intuitive simplicity of a childlike search-and-find game. Make players feel like cyber investigators, not classroom quiz takers.
+- **Estimated gameplay duration:** TBD; prioritize a short, complete experience.
+- **Primary objective:** Complete cubicle missions by identifying, capturing, documenting, sharing and resolving simulated threats.
+- **Games or concepts for inspiration:** Rosebud Cyber Clue Hunt (https://rosebud.ai/play/cyber-clue-hunt) and search-and-find puzzles; create original assets, code and content rather than copying protected material.
+
+## 3. Scope and Game Mechanics
+
+- **How the game begins:** Proposed: spawn in an office with a brief objective and intuitive movement/interact instructions.
+- **Core gameplay loop (required):** Explore office -> inspect a cubicle or its graph/monitor -> identify suspicious malware -> chase/capture the visual threat -> deliver it to the manager -> perform a simplified STIX documentation and TAXII sharing step -> receive antivirus/response item -> return to the original affected location -> apply the response and complete the mission.
+- **Player actions and controls:** Required: control a visible third-person character, move between cubicles, inspect clues, capture/collect malware, interact with manager, carry response item and remediate the correct workstation. Proposed desktop controls: WASD/arrow keys, a single interact key or click, contextual prompts. Exact bindings TBD.
+- **Rules:** The captured entity is a fictional representation, not real malware. Capture alone does not complete a mission. Remember the original infected cubicle even if the threat moves elsewhere; the matching response must be applied there. STIX describes intelligence and TAXII exchanges it; neither is a type of malware nor an antivirus. Provide clear feedback for invalid interactions and allow correction.
+- **Challenges or obstacles:** Different cubicle missions; malware may bounce or move between cubicles. Graphs/monitors may display indicators or suspicious activity. Players distinguish suspicious clues from harmless distractions. Threat movement and challenge complexity should remain approachable.
+- **Scoring system:** Proposed points for correct detection, capture, documentation, sharing and remediation; exact values and penalties TBD. Do not require scoring if it threatens core scope.
+- **Levels and progression:** Required: multiple cubicles with distinct missions. Proposed MVP: one office map and a small set of missions, gradually introducing concepts. Exact number TBD.
+- **Winning conditions:** Resolve assigned incidents by completing the required capture/report/response/return loop.
+- **Losing conditions:** TBD; proposed no permanent failure or harsh time limit in the MVP, with retries after mistakes.
+- **Replayability:** Proposed restart and optional randomized clue placement or threat routes.
+- **Mandatory features (P0):** Third-person character and office movement; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
+- **Optional features (P1):** Hints, additional malware varieties, richer animations, scoring/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
+- **Features explicitly excluded:** Passive-only learning; quiz-only gameplay; juvenile presentation; unnecessary complexity; paid dependencies; real malicious code or live threat transmission. Proposed MVP exclusions: multiplayer, accounts, external services, online leaderboards and large additional maps.
+
+### Educational implementation
+
+- **STIX (Structured Threat Information Expression):** A standard language and format for representing cyber threat intelligence. In-game, document the captured threat using a simplified evidence card containing threat type, observed indicator and behavior or relationships. This card is a teaching abstraction, not necessarily a standards-valid STIX object.
+- **TAXII (Trusted Automated Exchange of Intelligence Information):** An application-layer protocol for exchanging cyber threat intelligence. In-game, simulate sending the documented STIX intelligence through a manager/console to another defender or organization. Carrying the malware to the manager is a game metaphor, not TAXII itself.
+- **Antivirus/response:** A separate defensive action. Receiving a response item after reporting and applying it to the original cubicle completes the fictional incident. STIX and TAXII do not themselves detect, remove or neutralize malware.
+- **Learning feedback:** Use short, contextual explanations and active choices rather than long lectures. Clearly distinguish simulated gameplay from real-world incident response.
+
+## 4. Visual Design and User Experience
+
+- **Art style:** Adult-friendly, polished, slightly stylized; simple readable objects and threats. Proposed isometric or elevated third-person view (not yet a fixed camera or 3D requirement).
+- **Theme and atmosphere:** Modern office cybersecurity investigation; professional yet playful.
+- **Color palette:** Proposed charcoal, midnight blue, cyan, teal and amber; exact colors TBD.
+- **Characters or objects:** Visible playable cyber investigator, manager, office desks/cubicles, monitors, graphs, visible malware representations and antivirus/response items.
+- **Background and environment:** Navigable office containing distinct cubicle mission areas and manager station.
+- **Menus and interface:** Proposed concise mission tracker, contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
+- **Animations:** Required readable movement for character and moving malware; proposed simple capture, transfer and remediation feedback.
+- **Music and sound effects:** Optional; use original or appropriately licensed assets, with mute if audio is included.
+- **Accessibility requirements:** Beginner-friendly instructions and readable UI. Proposed keyboard controls, visible focus, adequate contrast and redundant text/icons so critical states do not depend on color alone; avoid flashing effects.
+
+## 5. Technical Requirements
+
+- **Target platform:** Proposed web browser.
+- **Programming language:** Proposed HTML, CSS and JavaScript; choose simplest reliable solution after design approval.
+- **Game engine or framework:** TBD; prefer dependency-free implementation or a lightweight free/open-source engine if needed for third-person movement.
+- **Supported devices:** Proposed desktop/laptop first; mobile support TBD.
+- **Single-player or multiplayer:** Proposed single-player MVP.
+- **Online or offline:** Proposed local/offline gameplay with optional static web hosting; no live threat service required.
+- **Save or progress tracking:** Proposed in-session mission state; persistence TBD.
+- **Performance requirements:** Responsive movement, stable interactions and reasonable performance on ordinary computers. Specific metrics TBD.
+- **Development limitations:** Very limited timeframe; minimize prompts, avoid paid tools and unnecessary dependencies; use free/open-source development technologies; original or compatible licensed assets only. GitHub is the shared repository (a proprietary hosting service).
+- **Final delivery format:** Proposed runnable browser game and complete source code in the GitHub repository, with launch instructions; hosting TBD.
+
+## 6. Development Do's and Don'ts
+
+### DO:
+
+- Preserve the approved game vision and requirements.
+- Use the simplest reliable technical solution.
+- Prioritize functional gameplay and intuitive controls.
+- Produce complete, maintainable, executable code.
+- Make minor, reversible decisions independently.
+- Anticipate errors and unexpected player behavior.
+- Test, troubleshoot, correct, and retest functionality.
+- Preserve working features when making revisions.
+- Maintain consistent visuals and game mechanics.
+- Disclose significant assumptions and limitations.
+- Keep STIX/TAXII explanations accurate and fictional threat content safe.
+
+### DON'T:
+
+- Introduce unnecessary features or scope creep.
+- Overengineer the game.
+- Alter the core vision without approval.
+- Include nonfunctional buttons or unfinished features.
+- Sacrifice usability for visual complexity.
+- Introduce unnecessary external dependencies.
+- Ask questions that can be resolved through reasonable, low-risk assumptions.
+- Repeat unsuccessful troubleshooting approaches without adjustment.
+- Claim functionality has been tested when it has not.
+- Declare completion before meeting the acceptance criteria.
+- Treat STIX or TAXII as malware, antivirus, or physical malware transfer.
+- Begin implementation before explicit authorization.
+
+## 7. Decision-Making Authority
+
+Make minor technical and design decisions independently when reversible and consistent with the approved vision. Request clarification only when a decision materially affects the game's purpose, scope, mechanics, cost, or functionality.
+
+When requirements conflict, apply the following priority:
+
+1. Mandatory requirements and restrictions.
+2. Core game vision.
+3. Functionality and reliability.
+4. User experience.
+5. Visual polish.
+6. Optional enhancements.
+
+**Additional decisions requiring team approval:** Implementation authorization, material changes to the core loop, major platform/engine or scope changes, paid services and changes to educational goals.
+
+**Additional creative freedom granted to the AI:** Suggest mission details, original visual assets, interface layout, low-risk controls and technical approaches; clearly mark proposed decisions until accepted.
+
+## 8. Development Workflow
+
+Once implementation is authorized, execute without requiring separate prompts for each stage:
+
+1. Analyze the requirements and identify conflicts.
+2. Establish a concise development plan.
+3. Implement the core gameplay.
+4. Implement the required interface and features.
+5. Test functionality using available tools.
+6. Identify and correct defects.
+7. Retest affected features.
+8. Evaluate the game against the acceptance criteria.
+9. Deliver the completed product.
+
+Continue independently within available capabilities until requirements are satisfied or a genuine blocker requires user intervention. During requirements gathering, update this document as team input arrives; do not prematurely implement.
+
+## 9. Quality Assurance — Definition of Done
+
+The game is considered complete when:
+
+- It launches without known runtime errors.
+- The core gameplay loop functions correctly.
+- All required controls and buttons work.
+- Scoring and progression function correctly, where applicable.
+- Winning, losing (if applicable), and restarting work as intended.
+- Required features are fully implemented.
+- The interface is readable and consistent.
+- The approved game vision is preserved.
+- Available tests have been performed.
+- Known limitations and unverified functionality are disclosed.
+
+**Additional game-specific acceptance criteria:**
+
+- The visible player character can navigate the office and interact with multiple cubicles.
+- Distinct cubicle missions exist, with inspectable clues and at least one moving/bouncing malware threat.
+- The player can identify and capture a simulated threat, deliver it to the manager and receive the appropriate response item.
+- The game records the original infected cubicle even if the threat moves; applying the response elsewhere does not incorrectly complete the mission.
+- STIX documentation and TAXII sharing are distinct interactive learning steps with accurate feedback.
+- The response can be applied at the correct cubicle, completing the mission with visible feedback.
+- Invalid or repeated actions do not break mission state; restart restores a playable state.
+- Presentation is adult-friendly while interactions remain easy for beginners.
+- No real malware, paid runtime dependency or unauthorized external data exchange is required.
+
+## 10. Final Deliverables
+
+Provide:
+
+- A complete, playable game.
+- Complete source code.
+- Instructions for launching and playing.
+- A concise summary of implemented features.
+- Testing and verification results.
+- Any known limitations or unresolved issues.
+
+**Additional deliverables:** Maintain this master prompt and README in the repository; provide asset attribution and licensing information if needed. MIT license already established.
+
+## 11. Final Execution Directive
+
+Use this document as the primary source of truth for development. Minimize unnecessary communication, maximize productive autonomy, and prioritize a polished, reliable product over unnecessary complexity.
+
+Treat blank or TBD optional fields as discretionary. Do not invent mandatory requirements. Resolve low-risk uncertainties independently and disclose meaningful assumptions.
+
+After explicit implementation authorization, do not merely describe how to build the game. Implement it, test it using available capabilities, correct identified defects, and deliver the finished product to the fullest extent possible. Until then, remain in collaborative design mode.
+
+### Revision history
+
+- v1.0: Original collaborative design template.
+- v1.1: Adult-friendly presentation while retaining intuitive childlike search-and-find mechanics.
+- v1.2: Third-person office exploration, distinct cubicle missions, moving malware, capture/manager/antivirus/return loop, and accurate interactive STIX/TAXII integration.
