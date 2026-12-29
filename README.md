@@ -1,6 +1,6 @@
 # Cyber Clue Hunt
 
-Cyber Clue Hunt is an adult-friendly, cross-platform 2D dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. It is currently in collaborative design.
+Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. It is currently in collaborative design.
 
 ## Game concept
 
@@ -44,13 +44,13 @@ Each mission increases in conceptual difficulty. Track correct answers per missi
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v1.6)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v1.7)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
 **Requirements gathering — no playable build has been published yet.**
 
-Cross-platform mobile-friendly 2D gameplay and free/open-source development technologies are required. A responsive HTML5 browser game is proposed for mobile phones, tablets and computers, using touch and keyboard/mouse controls. The Office Exploration visual direction is approved: isometric-style third-person exploration and eye-level first-person illustrated mission scenes. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities and abilities, and other implementation details remain open. Development will begin after explicit team authorization.
+Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: isometric-style third-person exploration and eye-level first-person illustrated mission scenes. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities and abilities, and other implementation details remain open. Development will begin after explicit team authorization.
 
 ## Getting started
 
