@@ -4,7 +4,7 @@ Cyber Clue Hunt is an adult-friendly, third-person educational cybersecurity gam
 
 ## Game concept
 
-Choose one of five playable main characters, then play as a cyber investigator exploring an office full of interactive cubicles. Each cubicle presents a different mission, with clues such as graphs, monitors and simulated malware that may bounce or move between workstations.
+Choose one of five playable main characters, then play as a cyber investigator exploring a modern office full of interactive cubicles, using the Office Exploration concept: an elevated isometric-style third-person view with walkable aisles, visible characters, workstations and a manager station. Each cubicle presents a different mission, with clues such as graphs, monitors and simulated malware that may bounce or move between workstations.
 
 The core mission loop is:
 
@@ -27,13 +27,13 @@ The core mission loop is:
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v1.3)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v1.4)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
 **Requirements gathering — no playable build has been published yet.**
 
-A lightweight browser-based implementation is proposed. The precise camera perspective, engine, mission count, controls, scoring, individual character identities and abilities, and other implementation details remain open. Development will begin after explicit team authorization.
+A lightweight browser-based implementation is proposed. The Office Exploration visual direction is approved. Exact camera projection, 2.5D versus 3D rendering, engine, mission count, controls, scoring, individual character identities and abilities, and other implementation details remain open. Development will begin after explicit team authorization.
 
 ## Getting started
 
