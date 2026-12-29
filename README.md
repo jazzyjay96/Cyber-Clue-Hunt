@@ -1,6 +1,6 @@
 # Cyber Clue Hunt
 
-Cyber Clue Hunt is an adult-friendly, third-person educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. It is currently in collaborative design.
+Cyber Clue Hunt is an adult-friendly, dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. It is currently in collaborative design.
 
 ## Game concept
 
@@ -8,12 +8,14 @@ Choose one of five playable main characters, then play as a cyber investigator e
 
 The core mission loop is:
 
-1. Select one of five main characters, explore the office and investigate a cubicle.
-2. Identify suspicious activity and capture the simulated malware.
-3. Deliver the captured threat to the manager.
-4. Document the threat using a simplified STIX intelligence card and simulate sharing that intelligence via TAXII.
-5. Receive an antivirus or appropriate response item.
-6. Return to the original affected cubicle and apply the response to resolve the incident.
+1. Select one of five main characters and explore the office in third person.
+2. Enter a cubicle mission and transition to first-person gameplay.
+3. Identify suspicious activity and capture the simulated malware.
+4. Deliver the captured threat to the manager.
+5. Document the threat using a simplified STIX intelligence card and simulate sharing that intelligence via TAXII.
+6. Receive an antivirus or appropriate response item.
+7. Return to the original affected cubicle and apply the response to resolve the incident.
+8. Return to third-person office exploration when the mission ends (proposed default).
 
 **STIX (Structured Threat Information Expression)** is a standardized language and format for representing cyber threat intelligence. **TAXII (Trusted Automated Exchange of Intelligence Information)** is an application-layer protocol for exchanging that intelligence. They are not malware types or antivirus tools. All threats and responses in this game are fictional simulations.
 
@@ -27,13 +29,13 @@ The core mission loop is:
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v1.4)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v1.5)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
 **Requirements gathering — no playable build has been published yet.**
 
-A lightweight browser-based implementation is proposed. The Office Exploration visual direction is approved. Exact camera projection, 2.5D versus 3D rendering, engine, mission count, controls, scoring, individual character identities and abilities, and other implementation details remain open. Development will begin after explicit team authorization.
+A lightweight browser-based implementation is proposed. The Office Exploration visual direction is approved. Third-person exploration and first-person active missions are required; exact camera projection, rendering approach, engine, mission count, controls, scoring, individual character identities and abilities, and other implementation details remain open. Development will begin after explicit team authorization.
 
 ## Getting started
 
