@@ -1,5 +1,5 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 1.3 | Collaborative Design Template | 2026-12-28**
+**Version 1.4 | Collaborative Design Template | 2026-12-28**
 
 **Status:** Requirements gathering. Do not begin implementation until the team explicitly authorizes it.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
@@ -13,7 +13,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 ## 2. Game Vision
 
 - **Game title:** Cyber Clue Hunt.
-- **Game concept:** Third-person interactive office investigation game. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
+- **Game concept:** Third-person interactive office investigation game using the approved Office Exploration visual concept: an elevated isometric-style view of a modern navigable office with visible characters and interactive cubicles. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
 - **Purpose of the game:** Teach cyber threat detection and the distinction between STIX and TAXII through meaningful interaction.
 - **Target audience:** Adults, cybersecurity beginners, students and professionals; no prior cybersecurity knowledge required.
 - **Game genre:** Educational, third-person investigation, hidden-object and capture-based mission game.
@@ -38,6 +38,12 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Optional features (P1):** Hints, additional malware varieties, richer animations, scoring/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
 - **Features explicitly excluded:** Passive-only learning; quiz-only gameplay; juvenile presentation; unnecessary complexity; paid dependencies; real malicious code or live threat transmission. Proposed MVP exclusions: multiplayer, accounts, external services, online leaderboards and large additional maps.
 
+### Office Exploration gameplay layout
+
+- **Required:** The Office Exploration concept is the primary gameplay environment, not a static menu or background. The chosen character physically moves through the office; players can inspect cubicle workstations, pursue and capture moving simulated malware, visit the manager, and return to the original affected workstation.
+- **Proposed:** A compact elevated/isometric-style office map with unobstructed aisles, a clearly visible manager desk, contextual interaction indicators and readable threat movement. Suggested initial cubicle themes: network graph, malware hunt, threat analysis and intelligence sharing. These themes and the number of cubicles are not fixed.
+- **Implementation:** Use original or appropriately licensed assets inspired by the earlier visual reference; no external template file has been supplied or licensed for direct reuse. Prefer 2.5D or simple 3D according to delivery cost and reliability, keeping the same visual direction.
+
 ### Character selection
 
 - **Required:** Exactly five distinct main characters are playable. All five must be available at the start, and the selected character must be visibly represented during office exploration and interactions.
@@ -53,11 +59,11 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 
 ## 4. Visual Design and User Experience
 
-- **Art style:** Adult-friendly, polished, slightly stylized; simple readable objects and threats. Proposed isometric or elevated third-person view (not yet a fixed camera or 3D requirement).
+- **Art style:** Required visual direction: the earlier Office Exploration concept (stylized modern office cubicles, desks and computer monitors, with an elevated isometric-style third-person view and visible playable character). Adult-friendly, polished and readable. Exact camera projection, true 3D versus 2.5D rendering, and artwork remain implementation decisions.
 - **Theme and atmosphere:** Modern office cybersecurity investigation; professional yet playful.
 - **Color palette:** Proposed charcoal, midnight blue, cyan, teal and amber; exact colors TBD.
 - **Characters or objects:** Five visually distinguishable playable cyber investigators, manager (non-playable), office desks/cubicles, monitors, graphs, visible malware representations and antivirus/response items.
-- **Background and environment:** Navigable office containing distinct cubicle mission areas and manager station.
+- **Background and environment:** Required: a navigable modern office based on the Office Exploration concept, with clearly separated cubicles, walkable aisles, interactive desks/monitors, visible moving malware and a manager station. Proposed compact layout: entrance/spawn, central aisle, four initial cubicle mission areas and manager office. Exact layout and mission count remain adjustable.
 - **Menus and interface:** Required character selection screen with five clearly identifiable options and selection confirmation. Proposed concise mission tracker, contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
 - **Animations:** Required readable movement for character and moving malware; proposed simple capture, transfer and remediation feedback.
 - **Music and sound effects:** Optional; use original or appropriately licensed assets, with mute if audio is included.
@@ -158,7 +164,7 @@ The game is considered complete when:
 **Additional game-specific acceptance criteria:**
 
 - Character selection offers exactly five distinct playable main characters. Each can be selected, appears correctly in gameplay, and can complete the core mission loop. Character choice does not block required educational content. Restart/new game supports selecting a different character (proposed).
-- The visible player character can navigate the office and interact with multiple cubicles.
+- The visible player character can navigate the office and interact with multiple cubicles. The primary gameplay screen follows the Office Exploration concept with an elevated isometric-style view, readable aisles and workstation interactions; the manager and original infected workstation are reachable.
 - Distinct cubicle missions exist, with inspectable clues and at least one moving/bouncing malware threat.
 - The player can identify and capture a simulated threat, deliver it to the manager and receive the appropriate response item.
 - The game records the original infected cubicle even if the threat moves; applying the response elsewhere does not incorrectly complete the mission.
@@ -195,3 +201,4 @@ After explicit implementation authorization, do not merely describe how to build
 - v1.1: Adult-friendly presentation while retaining intuitive childlike search-and-find mechanics.
 - v1.2: Third-person office exploration, distinct cubicle missions, moving malware, capture/manager/antivirus/return loop, and accurate interactive STIX/TAXII integration.
 - v1.3: Added exactly five selectable playable main characters and character selection before missions; individual identities and special abilities remain open.
+- v1.4: Approved Office Exploration visual concept as the primary navigable gameplay environment, with elevated isometric-style office presentation; exact layout and rendering implementation remain open.
