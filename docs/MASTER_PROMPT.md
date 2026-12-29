@@ -1,5 +1,5 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 1.5 | Collaborative Design Template | 2026-12-28**
+**Version 1.6 | Collaborative Design Template | 2026-12-28**
 
 **Status:** Requirements gathering. Do not begin implementation until the team explicitly authorizes it.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
@@ -13,36 +13,36 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 ## 2. Game Vision
 
 - **Game title:** Cyber Clue Hunt.
-- **Game concept:** Dual-perspective interactive office investigation game using the approved Office Exploration visual concept: elevated isometric-style third-person office exploration before and between missions, with first-person gameplay during active missions. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
+- **Game concept:** Cross-platform, mobile-friendly 2D dual-perspective interactive office investigation game using the approved Office Exploration visual concept: elevated isometric-style third-person office exploration before and between missions, with first-person gameplay during active missions. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
 - **Purpose of the game:** Teach cyber threat detection and the distinction between STIX and TAXII through meaningful interaction.
 - **Target audience:** Adults, cybersecurity beginners, students and professionals; no prior cybersecurity knowledge required.
-- **Game genre:** Educational, third-person investigation, hidden-object and capture-based mission game.
+- **Game genre:** Educational 2D, dual-perspective investigation, hidden-object and capture-based mission game.
 - **Desired player experience:** Adult-friendly and engaging, with the intuitive simplicity of a childlike search-and-find game. Make players feel like cyber investigators, not classroom quiz takers.
 - **Estimated gameplay duration:** TBD; prioritize a short, complete experience.
-- **Primary objective:** Complete cubicle missions by identifying, capturing, documenting, sharing and resolving simulated threats.
+- **Primary objective:** Complete seven increasingly difficult cubicle missions by identifying, capturing, documenting, sharing and resolving simulated threats, and track correct answers across 49 educational questions.
 - **Games or concepts for inspiration:** Rosebud Cyber Clue Hunt (https://rosebud.ai/play/cyber-clue-hunt) and search-and-find puzzles; create original assets, code and content rather than copying protected material.
 
 ## 3. Scope and Game Mechanics
 
 - **How the game begins:** Required: present a character selection screen with exactly five playable main characters before the office missions begin. The player chooses one character to control in third person during office exploration before accepting or entering a mission. Proposed: then spawn in the office with a brief objective and intuitive movement/interact instructions.
 - **Core gameplay loop (required):** Choose one of five main characters -> explore office in third person -> enter/start a cubicle mission and transition to first person -> inspect the cubicle or its graph/monitor -> identify suspicious malware -> chase/capture the visual threat -> deliver it to the manager -> perform a simplified STIX documentation and TAXII sharing step -> receive antivirus/response item -> return to the original affected location -> apply the response and complete the mission -> return to third-person office exploration.
-- **Player actions and controls:** Required: control a visible character in third-person exploration and use first-person controls during active missions, move between cubicles, inspect clues, capture/collect malware, interact with manager, carry response item and remediate the correct workstation. Proposed desktop controls: WASD/arrow keys, a single interact key or click, contextual prompts. Exact bindings TBD.
+- **Player actions and controls:** Required: control a visible character in third-person exploration and use first-person controls during active missions, move between cubicles, inspect clues, capture/collect malware, interact with manager, carry response item and remediate the correct workstation. Required: playable with touch on mobile and keyboard/mouse on desktop, without requiring hover or a physical keyboard. Proposed desktop controls: WASD/arrow keys, interact key or click; mobile: virtual directional pad or tap-to-move and touch interaction. Exact bindings TBD.
 - **Rules:** The captured entity is a fictional representation, not real malware. Capture alone does not complete a mission. Remember the original infected cubicle even if the threat moves elsewhere; the matching response must be applied there. STIX describes intelligence and TAXII exchanges it; neither is a type of malware nor an antivirus. Provide clear feedback for invalid interactions and allow correction.
 - **Challenges or obstacles:** Different cubicle missions; malware may bounce or move between cubicles. Graphs/monitors may display indicators or suspicious activity. Players distinguish suspicious clues from harmless distractions. Threat movement and challenge complexity should remain approachable.
-- **Scoring system:** Proposed points for correct detection, capture, documentation, sharing and remediation; exact values and penalties TBD. Do not require scoring if it threatens core scope.
-- **Levels and progression:** Required: multiple cubicles with distinct missions. Proposed MVP: one office map and a small set of missions, gradually introducing concepts. Exact number TBD.
+- **Scoring system (required):** Record correct answers per mission and across the full game. Question counts increase by one per mission: 4, 5, 6, 7, 8, 9 and 10, totaling 49. Display correct answers out of the current mission total and cumulative correct answers out of 49; track answered count separately from correct count. Proposed: score one point for a correct first submitted answer, zero for an incorrect answer; give explanatory feedback and allow learning retries without inflating the score. Extra action points and achievements are optional.
+- **Levels and progression (required):** Exactly seven distinct cubicle missions arranged from easy to increasingly difficult. Start with four questions in mission 1, add one per subsequent mission, and end with ten questions in mission 7. Proposed: sequential mission unlocking after completion, not perfect scores, to support learning and ensure a predictable difficulty curve.
 - **Winning conditions:** Resolve assigned incidents by completing the required capture/report/response/return loop.
 - **Losing conditions:** TBD; proposed no permanent failure or harsh time limit in the MVP, with retries after mistakes.
 - **Replayability:** Proposed restart and optional randomized clue placement or threat routes.
-- **Mandatory features (P0):** Exactly five selectable playable main characters and a functional character selection screen; third-person office exploration, first-person active missions and reliable perspective transitions; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
-- **Optional features (P1):** Hints, additional malware varieties, richer animations, scoring/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
+- **Mandatory features (P0):** Cross-platform mobile-friendly 2D gameplay with free/open-source implementation; seven progressively harder missions with exactly 49 total questions, per-mission and overall correct-answer tracking; exactly five selectable playable main characters and a functional character selection screen; third-person office exploration, first-person active missions and reliable perspective transitions; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
+- **Optional features (P1):** Hints, additional malware varieties, richer animations, extra action-based points/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
 - **Features explicitly excluded:** Passive-only learning; quiz-only gameplay; juvenile presentation; unnecessary complexity; paid dependencies; real malicious code or live threat transmission. Proposed MVP exclusions: multiplayer, accounts, external services, online leaderboards and large additional maps.
 
 ### Office Exploration gameplay layout
 
 - **Required:** The Office Exploration concept is the primary gameplay environment, not a static menu or background. The chosen character physically moves through the office; players can inspect cubicle workstations, pursue and capture moving simulated malware, visit the manager, and return to the original affected workstation.
-- **Proposed:** A compact elevated/isometric-style office map with unobstructed aisles, a clearly visible manager desk, contextual interaction indicators and readable threat movement. Suggested initial cubicle themes: network graph, malware hunt, threat analysis and intelligence sharing. These themes and the number of cubicles are not fixed.
-- **Implementation:** Use original or appropriately licensed assets inspired by the earlier visual reference; no external template file has been supplied or licensed for direct reuse. Prefer the simplest reliable free/open-source rendering approach that supports both third-person office exploration and first-person missions. Simple 3D with a shared office scene is a proposed approach; 2.5D is acceptable only if it can faithfully deliver both perspectives.
+- **Proposed:** A compact elevated/isometric-style office map with unobstructed aisles, a clearly visible manager desk, contextual interaction indicators and readable threat movement. Provide seven mission cubicles or distinct mission areas. Suggested themes appear in the mission progression table; exact theme assignments and floor plan remain adjustable.
+- **Implementation:** Use original or appropriately licensed assets inspired by the earlier visual reference; no external template file has been supplied or licensed for direct reuse. Required: 2D rendering using free/open-source development tools. Use an isometric-style 2D office map for third-person exploration and eye-level illustrated 2D scenes for first-person mission interactions. Simulate navigation between workstations and manager through connected 2D scenes or hotspots. Do not require a 3D engine or 3D assets.
 
 ### Dual-perspective gameplay and camera transitions
 
@@ -50,6 +50,23 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Proposed default flow:** A deliberate mission-start interaction switches to a first-person view from the selected character's eye level. Keep first person for the active mission, including investigation, capture, manager reporting and the return/remediation step; return to third person after mission completion or exit. The player may explore freely in third person between missions. A manual perspective override during missions is optional and not yet approved.
 - **Required continuity:** Preserve player identity, position, mission progress, inventory, original infected cubicle, captured threat and response item through camera transitions. Avoid duplicate mission starts or lost progress. In first person, make workstations, threats, interaction prompts and navigation readable and usable; the player's full avatar need not be visible.
 - **Proposed accessibility:** Brief non-disorienting transition, adjustable look sensitivity if mouse-look is used, no mandatory camera shake, and clear instructions for each view. Exact controls, field of view, transition animation and rendering technology remain TBD.
+
+### Seven-mission progression and scoring
+
+| Mission | Questions | Proposed theme | Proposed difficulty |
+|---|---:|---|---|
+| 1 | 4 | Basic malware identification | Introductory |
+| 2 | 5 | Suspicious network activity | Easy |
+| 3 | 6 | Threat indicators and evidence | Easy to intermediate |
+| 4 | 7 | STIX documentation | Intermediate |
+| 5 | 8 | TAXII intelligence sharing | Intermediate to advanced |
+| 6 | 9 | Correlating threats across cubicles | Advanced |
+| 7 | 10 | Complete incident-response scenario | Most challenging |
+| **Total** | **49** | | |
+
+- Required: increase question count and conceptual difficulty with each mission, using interactive questions tied to clues, capture, reporting and remediation instead of a standalone quiz.
+- Required: record each question outcome once, prevent duplicate scoring, preserve results through perspective changes, and show mission and final summaries (correct/total, with an overall score out of 49).
+- Proposed: display current question number, correct count, and mission number; provide short corrective feedback and a review of missed questions. Allow retries to learn without changing first-attempt scores; starting a new game resets the score. Exact question content and retry policy remain adjustable.
 
 ### Character selection
 
@@ -66,28 +83,28 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 
 ## 4. Visual Design and User Experience
 
-- **Art style:** Required visual direction: the earlier Office Exploration concept (stylized modern office cubicles, desks and computer monitors, with an elevated isometric-style third-person view and visible playable character during exploration, and a first-person eye-level view during missions). Adult-friendly, polished and readable. Exact camera projection and artwork remain implementation decisions. Choose a rendering approach that genuinely supports both perspectives rather than substituting a zoomed overhead view for first person.
+- **Art style:** Required visual direction: the earlier Office Exploration concept (stylized modern office cubicles, desks and computer monitors, with an elevated isometric-style third-person view and visible playable character during exploration, and a first-person eye-level view during missions). Adult-friendly, polished and readable. Use 2D artwork for both views: an elevated/isometric-style sprite-based office and eye-level illustrated interactive mission scenes. First-person means viewing through the character's eyes, not simply zooming the overhead map; no full 3D rendering is required.
 - **Theme and atmosphere:** Modern office cybersecurity investigation; professional yet playful.
 - **Color palette:** Proposed charcoal, midnight blue, cyan, teal and amber; exact colors TBD.
 - **Characters or objects:** Five visually distinguishable playable cyber investigators, manager (non-playable), office desks/cubicles, monitors, graphs, visible malware representations and antivirus/response items.
-- **Background and environment:** Required: a navigable modern office based on the Office Exploration concept, with clearly separated cubicles, walkable aisles, interactive desks/monitors, visible moving malware and a manager station. Proposed compact layout: entrance/spawn, central aisle, four initial cubicle mission areas and manager office. Exact layout and mission count remain adjustable.
-- **Menus and interface:** Required character selection screen with five clearly identifiable options and selection confirmation. Proposed concise mission tracker, contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
+- **Background and environment:** Required: a navigable modern office based on the Office Exploration concept, with clearly separated cubicles, walkable aisles, interactive desks/monitors, visible moving malware and a manager station. Proposed compact layout: entrance/spawn, central aisle, seven cubicle mission areas and manager office. Exact floor plan remains adjustable; seven missions are required.
+- **Menus and interface:** Required character selection screen with five clearly identifiable options and selection confirmation. Required responsive mission/question tracker and correct-answer score displays, including mission results and final score out of 49. Proposed contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
 - **Animations:** Required readable movement for character and moving malware; proposed simple capture, transfer and remediation feedback.
 - **Music and sound effects:** Optional; use original or appropriately licensed assets, with mute if audio is included.
 - **Accessibility requirements:** Beginner-friendly instructions and readable UI. Proposed keyboard controls, visible focus, adequate contrast and redundant text/icons so critical states do not depend on color alone; avoid flashing effects.
 
 ## 5. Technical Requirements
 
-- **Target platform:** Proposed web browser.
-- **Programming language:** Proposed HTML, CSS and JavaScript; choose simplest reliable solution after design approval.
-- **Game engine or framework:** TBD; prefer dependency-free implementation or a lightweight free/open-source engine if needed for third-person movement.
-- **Supported devices:** Proposed desktop/laptop first; mobile support TBD.
+- **Target platform (required):** Versatile cross-platform 2D game supporting mobile and desktop. Proposed delivery: responsive browser game for iOS, Android, Windows, macOS and Linux through compatible browsers, with optional installable web app later.
+- **Programming language:** Proposed HTML, CSS and JavaScript using web standards; choose simplest reliable free/open-source approach after design approval.
+- **Game engine or framework:** Required free/open-source 2D stack; proposed HTML5 Canvas and JavaScript, with a lightweight open-source 2D framework only if it reduces development effort. Final framework TBD.
+- **Supported devices (required):** Mobile phones, tablets and desktop/laptop computers with responsive scaling, touch controls and keyboard/mouse support. Proposed landscape gameplay with usable guidance on small screens; exact orientation support TBD.
 - **Single-player or multiplayer:** Proposed single-player MVP; selecting one of five playable characters does not imply multiplayer.
 - **Online or offline:** Proposed local/offline gameplay with optional static web hosting; no live threat service required.
-- **Save or progress tracking:** Proposed in-session mission state; persistence TBD.
-- **Performance requirements:** Responsive movement, stable interactions and reasonable performance on ordinary computers. Specific metrics TBD.
+- **Save or progress tracking:** Required in-session mission progress, answered question IDs and correct-answer totals across all seven missions and camera transitions. Proposed local-device persistence; cross-device synchronization not required.
+- **Performance requirements:** Responsive movement, stable touch and desktop interactions, readable UI and reasonable performance on ordinary mobile devices and computers. Specific metrics TBD.
 - **Development limitations:** Very limited timeframe; minimize prompts, avoid paid tools and unnecessary dependencies; use free/open-source development technologies; original or compatible licensed assets only. GitHub is the shared repository (a proprietary hosting service).
-- **Final delivery format:** Proposed runnable browser game and complete source code in the GitHub repository, with launch instructions; hosting TBD.
+- **Final delivery format:** Complete cross-platform mobile-friendly 2D game and open-source code in the GitHub repository under the existing MIT license, with launch instructions. Proposed static browser delivery; hosting TBD.
 
 ## 6. Development Do's and Don'ts
 
@@ -171,8 +188,10 @@ The game is considered complete when:
 **Additional game-specific acceptance criteria:**
 
 - Character selection offers exactly five distinct playable main characters. Each can be selected, appears correctly in gameplay, and can complete the core mission loop. Character choice does not block required educational content. Restart/new game supports selecting a different character (proposed).
-- The visible player character can navigate the office and interact with multiple cubicles in elevated isometric-style third person. Starting a mission switches to a genuine first-person perspective; completing/exiting a mission returns to third-person exploration under the proposed default flow. The manager and original infected workstation are reachable. Camera changes preserve selected character, inventory, mission state and location, and all required interactions work in their intended view.
-- Distinct cubicle missions exist, with inspectable clues and at least one moving/bouncing malware threat.
+- The visible player character can navigate the office and interact with multiple cubicles in elevated isometric-style third person. Starting a mission switches to an eye-level first-person 2D interactive scene rather than an overhead zoom; completing/exiting a mission returns to third-person exploration under the proposed default flow. The manager and original infected workstation are reachable. Camera changes preserve selected character, inventory, mission state and location, and all required interactions work in their intended view.
+- Exactly seven distinct missions exist, with inspectable clues and at least one moving/bouncing malware threat. Mission question counts are exactly 4, 5, 6, 7, 8, 9 and 10, with increasing difficulty.
+- Mission and cumulative correct-answer scores are accurate, bounded by the relevant totals (49 overall), survive view transitions, cannot be inflated by duplicate submissions, and reset correctly for a new game.
+- The 2D game is playable on representative mobile and desktop browsers with touch and keyboard/mouse input, readable responsive layouts, and no mandatory paid dependencies. Document any device/browser combinations not tested.
 - The player can identify and capture a simulated threat, deliver it to the manager and receive the appropriate response item.
 - The game records the original infected cubicle even if the threat moves; applying the response elsewhere does not incorrectly complete the mission.
 - STIX documentation and TAXII sharing are distinct interactive learning steps with accurate feedback.
@@ -210,3 +229,4 @@ After explicit implementation authorization, do not merely describe how to build
 - v1.3: Added exactly five selectable playable main characters and character selection before missions; individual identities and special abilities remain open.
 - v1.4: Approved Office Exploration visual concept as the primary navigable gameplay environment, with elevated isometric-style office presentation; exact layout and rendering implementation remain open.
 - v1.5: Added dual-perspective gameplay: third-person office exploration and first-person active missions; proposed automatic transitions and persistent mission state across views.
+- v1.6: Seven escalating missions (4–10 questions, 49 total), correct-answer scoring, cross-platform mobile-friendly 2D open-source requirements; retained third-person exploration and first-person mission views using 2D artwork.
