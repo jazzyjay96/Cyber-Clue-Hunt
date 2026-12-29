@@ -40,17 +40,18 @@ Each mission increases in conceptual difficulty. Track correct answers per missi
 - A recurring eccentric boss (octopus-inspired concept) distracts players during missions.
 - Players start with four lives and can never exceed four. Completing a task within its allotted time earns one extra life, capped at four. Exact timeout penalties and task granularity remain design decisions.
 
+Every character earns extra time for qualifying item deliveries to the manager in Timed mode, regardless of ability or correct-answer count. The bonus amount remains adjustable. Untimed mode has no countdown.
+
 ## Character abilities
 
-The five playable characters will have ability options derived from team descriptions. Four ability concepts are confirmed so far; the first three unlock after three correct answers:
+The five playable characters will have ability options derived from team descriptions. Exactly three special ability types are approved, each unlocked after three correct answers:
 
 - **Boss Distraction:** Temporarily remove the boss for 10 seconds while tasks continue.
 - **Mission Assistance:** Receive assistance completing mission steps.
 - **Express Delivery:** Gain increased walking speed when traveling to the manager's office.
 
-- **Time Extension:** Gain additional mission time for delivering items to the manager's office. A three-correct-answer prerequisite is proposed; bonus duration and frequency remain open.
 
-One remaining ability, specific character assignments and exact activation rules are still being defined. All characters retain access to the same educational missions and scoring system.
+No additional special abilities are planned. How the three approved abilities are assigned or offered to the five characters remains open. All characters retain access to the same educational missions and scoring system.
 
 ## Project goals
 
@@ -62,13 +63,13 @@ One remaining ability, specific character assignments and exact activation rules
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v2.0)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v2.1)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
 **Requirements gathering — no playable build has been published yet.**
 
-Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities, ability assignments, one remaining ability, exact timer increments and life-loss rules, and other implementation details remain open. Development will begin after explicit team authorization.
+Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities, ability assignments, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. Development will begin after explicit team authorization.
 
 ## Getting started
 
