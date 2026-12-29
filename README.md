@@ -4,17 +4,17 @@ Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective education
 
 ## Game concept
 
-Choose one of five playable main characters, then play as a cyber investigator exploring a modern office full of interactive cubicles, using the Office Exploration concept: an elevated isometric-style third-person view with walkable aisles, visible characters, workstations and a manager station. Seven cubicle missions progress from easy to increasingly challenging, with clues such as graphs, monitors and simulated malware that may bounce or move between workstations.
+Choose one of five playable main characters, then play as a cyber investigator exploring a cinematic, realistic 2D office with interactive cubicles, a connected data center and server rooms, using the Office Exploration concept: an elevated isometric-style third-person view with walkable aisles, visible characters, workstations and a manager station. Seven cubicle-led missions progress from easy to increasingly challenging, with interactive Packet Tracer-inspired fictional network graphs, monitors and simulated malware that may bounce between cubicles or travel along network links. Investigate connected workstations, switches, routers and servers without using real traffic or proprietary simulator assets.
 
 The core mission loop is:
 
-1. Select one of five main characters and explore the office in third person.
+1. Select one of five main characters, choose Timed or Untimed mode, and explore the office in third person.
 2. Enter a cubicle mission and transition to an eye-level first-person 2D scene.
-3. Identify suspicious activity and capture the simulated malware.
+3. Inspect network graphs or workstation clues, follow suspicious activity and capture the simulated malware while avoiding distractions from an eccentric octopus-inspired boss.
 4. Deliver the captured threat to the manager.
 5. Document the threat using a simplified STIX intelligence card and simulate sharing that intelligence via TAXII.
 6. Receive an antivirus or appropriate response item.
-7. Return to the original affected cubicle and apply the response to resolve the incident.
+7. Return to the original affected cubicle or linked workstation and apply the response to resolve the incident.
 8. Return to third-person office exploration when the mission ends (proposed default).
 
 ## Mission progression and scoring
@@ -34,15 +34,23 @@ Each mission increases in conceptual difficulty. Track correct answers per missi
 
 **STIX (Structured Threat Information Expression)** is a standardized language and format for representing cyber threat intelligence. **TAXII (Trusted Automated Exchange of Intelligence Information)** is an application-layer protocol for exchanging that intelligence. They are not malware types or antivirus tools. All threats and responses in this game are fictional simulations.
 
+## Mission timers, boss and lives
+
+- Timed or Untimed mode is selectable. The first timed mission lasts three minutes, subsequent missions have increasing time budgets, and the seventh/final boss mission lasts 7–10 minutes. Exact increments are adjustable.
+- A recurring eccentric boss (octopus-inspired concept) distracts players during missions.
+- Players start with four lives and can never exceed four. Completing a task within its allotted time earns one extra life, capped at four. Exact timeout penalties and task granularity remain design decisions.
+
 ## Character abilities
 
-The five playable characters will have ability options derived from team descriptions. Three ability concepts are confirmed so far, each unlocked after three correct answers:
+The five playable characters will have ability options derived from team descriptions. Four ability concepts are confirmed so far; the first three unlock after three correct answers:
 
 - **Boss Distraction:** Temporarily remove the boss for 10 seconds while tasks continue.
 - **Mission Assistance:** Receive assistance completing mission steps.
 - **Express Delivery:** Gain increased walking speed when traveling to the manager's office.
 
-Two remaining abilities, specific character assignments and exact activation rules are still being defined. All characters retain access to the same educational missions and scoring system.
+- **Time Extension:** Gain additional mission time for delivering items to the manager's office. A three-correct-answer prerequisite is proposed; bonus duration and frequency remain open.
+
+One remaining ability, specific character assignments and exact activation rules are still being defined. All characters retain access to the same educational missions and scoring system.
 
 ## Project goals
 
@@ -54,13 +62,13 @@ Two remaining abilities, specific character assignments and exact activation rul
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v1.8)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v2.0)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
 **Requirements gathering — no playable build has been published yet.**
 
-Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: isometric-style third-person exploration and eye-level first-person illustrated mission scenes. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities, ability assignments, two remaining abilities, and other implementation details remain open. Development will begin after explicit team authorization.
+Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities, ability assignments, one remaining ability, exact timer increments and life-loss rules, and other implementation details remain open. Development will begin after explicit team authorization.
 
 ## Getting started
 
