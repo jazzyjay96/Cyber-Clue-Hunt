@@ -4,11 +4,11 @@ Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective education
 
 ## Game concept
 
-Choose one of five playable main characters, then play as a cyber investigator exploring a cinematic, realistic 2D office with interactive cubicles, a connected data center and server rooms, using the Office Exploration concept: an elevated isometric-style third-person view with walkable aisles, visible characters, workstations and a manager station. Seven cubicle-led missions progress from easy to increasingly challenging, with interactive Packet Tracer-inspired fictional network graphs, monitors and simulated malware that may bounce between cubicles or travel along network links. Investigate connected workstations, switches, routers and servers without using real traffic or proprietary simulator assets.
+Choose Cartoon or Realistic visual mode, one of five playable main characters and any one of three special abilities, then play as a cyber investigator exploring a retro cartoon or cinematic realistic 2D office with interactive cubicles, a connected data center and server rooms, using the Office Exploration concept: an elevated isometric-style third-person view with walkable aisles, visible characters, workstations and a manager station. Seven cubicle-led missions progress from easy to increasingly challenging, with interactive Packet Tracer-inspired fictional network graphs, monitors and simulated malware that may bounce between cubicles or travel along network links. Investigate connected workstations, switches, routers and servers without using real traffic or proprietary simulator assets.
 
 The core mission loop is:
 
-1. Select one of five main characters, choose Timed or Untimed mode, and explore the office in third person.
+1. Select Cartoon or Realistic mode, one of five main characters, any one of three special abilities and Timed or Untimed mode; explore the office in third person.
 2. Enter a cubicle mission and transition to an eye-level first-person 2D scene.
 3. Inspect network graphs or workstation clues, follow suspicious activity and capture the simulated malware while avoiding distractions from an eccentric octopus-inspired boss.
 4. Deliver the captured threat to the manager.
@@ -42,16 +42,22 @@ Each mission increases in conceptual difficulty. Track correct answers per missi
 
 Every character earns extra time for qualifying item deliveries to the manager in Timed mode, regardless of ability or correct-answer count. The bonus amount remains adjustable. Untimed mode has no countdown.
 
+## Visual modes and playable characters
+
+Choose between original retro cartoon art inspired by late-1980s/early-1990s cel animation and cinematic realistic 2D art. Both modes share the same maps, controls, questions, difficulty, lives, scoring and abilities. Character designs are original, not official television characters.
+
+Proposed adult investigator roster: Dex Carter (security analyst), Roxie Volt (incident responder), Milo Static (hardware specialist), Tasha Trace (digital investigator), and Jett Byte (network technician). Each has matching cartoon and realistic appearances. See the master prompt for detailed design descriptions.
+
 ## Character abilities
 
-The five playable characters will have ability options derived from team descriptions. Exactly three special ability types are approved, each unlocked after three correct answers:
+All five playable characters can independently select any one of the three approved special abilities at game setup. No ability is tied to a specific character. Each unlocks after three correct answers:
 
 - **Boss Distraction:** Temporarily remove the boss for 10 seconds while tasks continue.
 - **Mission Assistance:** Receive assistance completing mission steps.
 - **Express Delivery:** Gain increased walking speed when traveling to the manager's office.
 
 
-No additional special abilities are planned. How the three approved abilities are assigned or offered to the five characters remains open. All characters retain access to the same educational missions and scoring system.
+No additional special abilities are planned. All 15 character/ability combinations are valid. All characters retain access to the same educational missions and scoring system.
 
 ## Project goals
 
@@ -63,13 +69,13 @@ No additional special abilities are planned. How the three approved abilities ar
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v2.1)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v2.2)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
 **Requirements gathering — no playable build has been published yet.**
 
-Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, individual character identities, ability assignments, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. Development will begin after explicit team authorization.
+Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: player-selectable retro cartoon or realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, final character artwork and proposed identities, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. Development will begin after explicit team authorization.
 
 ## Getting started
 
