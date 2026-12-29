@@ -1,5 +1,5 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 1.6 | Collaborative Design Template | 2026-12-28**
+**Version 1.7 | Collaborative Design Template | 2026-12-28**
 
 **Status:** Requirements gathering. Do not begin implementation until the team explicitly authorizes it.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
@@ -13,7 +13,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 ## 2. Game Vision
 
 - **Game title:** Cyber Clue Hunt.
-- **Game concept:** Cross-platform, mobile-friendly 2D dual-perspective interactive office investigation game using the approved Office Exploration visual concept: elevated isometric-style third-person office exploration before and between missions, with first-person gameplay during active missions. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
+- **Game concept:** Browser-only, mobile-friendly 2D dual-perspective interactive office investigation game using the approved Office Exploration visual concept: elevated isometric-style third-person office exploration before and between missions, with first-person gameplay during active missions. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
 - **Purpose of the game:** Teach cyber threat detection and the distinction between STIX and TAXII through meaningful interaction.
 - **Target audience:** Adults, cybersecurity beginners, students and professionals; no prior cybersecurity knowledge required.
 - **Game genre:** Educational 2D, dual-perspective investigation, hidden-object and capture-based mission game.
@@ -34,7 +34,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Winning conditions:** Resolve assigned incidents by completing the required capture/report/response/return loop.
 - **Losing conditions:** TBD; proposed no permanent failure or harsh time limit in the MVP, with retries after mistakes.
 - **Replayability:** Proposed restart and optional randomized clue placement or threat routes.
-- **Mandatory features (P0):** Cross-platform mobile-friendly 2D gameplay with free/open-source implementation; seven progressively harder missions with exactly 49 total questions, per-mission and overall correct-answer tracking; exactly five selectable playable main characters and a functional character selection screen; third-person office exploration, first-person active missions and reliable perspective transitions; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
+- **Mandatory features (P0):** Browser-only mobile-friendly 2D gameplay with free/open-source implementation; seven progressively harder missions with exactly 49 total questions, per-mission and overall correct-answer tracking; exactly five selectable playable main characters and a functional character selection screen; third-person office exploration, first-person active missions and reliable perspective transitions; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
 - **Optional features (P1):** Hints, additional malware varieties, richer animations, extra action-based points/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
 - **Features explicitly excluded:** Passive-only learning; quiz-only gameplay; juvenile presentation; unnecessary complexity; paid dependencies; real malicious code or live threat transmission. Proposed MVP exclusions: multiplayer, accounts, external services, online leaderboards and large additional maps.
 
@@ -95,16 +95,16 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 
 ## 5. Technical Requirements
 
-- **Target platform (required):** Versatile cross-platform 2D game supporting mobile and desktop. Proposed delivery: responsive browser game for iOS, Android, Windows, macOS and Linux through compatible browsers, with optional installable web app later.
+- **Target platform (required):** Web browser only. Deliver a responsive 2D website game playable directly through compatible desktop, tablet and mobile browsers. No native apps, app-store releases, downloadable executables, or installable web app/PWA are in scope.
 - **Programming language:** Proposed HTML, CSS and JavaScript using web standards; choose simplest reliable free/open-source approach after design approval.
 - **Game engine or framework:** Required free/open-source 2D stack; proposed HTML5 Canvas and JavaScript, with a lightweight open-source 2D framework only if it reduces development effort. Final framework TBD.
-- **Supported devices (required):** Mobile phones, tablets and desktop/laptop computers with responsive scaling, touch controls and keyboard/mouse support. Proposed landscape gameplay with usable guidance on small screens; exact orientation support TBD.
+- **Supported devices (required):** Mobile phones, tablets and desktop/laptop computers through compatible web browsers only, with responsive scaling, touch controls and keyboard/mouse support. Proposed landscape gameplay with usable guidance on small screens; exact orientation support TBD.
 - **Single-player or multiplayer:** Proposed single-player MVP; selecting one of five playable characters does not imply multiplayer.
-- **Online or offline:** Proposed local/offline gameplay with optional static web hosting; no live threat service required.
+- **Online or offline:** Browser-based gameplay served by a static website; no live threat service or dedicated gameplay backend required. Offline/installable app support is out of scope; local browser testing is permitted.
 - **Save or progress tracking:** Required in-session mission progress, answered question IDs and correct-answer totals across all seven missions and camera transitions. Proposed local-device persistence; cross-device synchronization not required.
 - **Performance requirements:** Responsive movement, stable touch and desktop interactions, readable UI and reasonable performance on ordinary mobile devices and computers. Specific metrics TBD.
 - **Development limitations:** Very limited timeframe; minimize prompts, avoid paid tools and unnecessary dependencies; use free/open-source development technologies; original or compatible licensed assets only. GitHub is the shared repository (a proprietary hosting service).
-- **Final delivery format:** Complete cross-platform mobile-friendly 2D game and open-source code in the GitHub repository under the existing MIT license, with launch instructions. Proposed static browser delivery; hosting TBD.
+- **Final delivery format:** Complete browser-only mobile-friendly 2D game and open-source code in the GitHub repository under the existing MIT license, with a browser launch URL and instructions. Static hosting proposed; provider TBD. No separate native or installable packages.
 
 ## 6. Development Do's and Don'ts
 
@@ -191,7 +191,7 @@ The game is considered complete when:
 - The visible player character can navigate the office and interact with multiple cubicles in elevated isometric-style third person. Starting a mission switches to an eye-level first-person 2D interactive scene rather than an overhead zoom; completing/exiting a mission returns to third-person exploration under the proposed default flow. The manager and original infected workstation are reachable. Camera changes preserve selected character, inventory, mission state and location, and all required interactions work in their intended view.
 - Exactly seven distinct missions exist, with inspectable clues and at least one moving/bouncing malware threat. Mission question counts are exactly 4, 5, 6, 7, 8, 9 and 10, with increasing difficulty.
 - Mission and cumulative correct-answer scores are accurate, bounded by the relevant totals (49 overall), survive view transitions, cannot be inflated by duplicate submissions, and reset correctly for a new game.
-- The 2D game is playable on representative mobile and desktop browsers with touch and keyboard/mouse input, readable responsive layouts, and no mandatory paid dependencies. Document any device/browser combinations not tested.
+- The 2D game launches directly in representative mobile and desktop browsers without requiring installation, with touch and keyboard/mouse input, readable responsive layouts, and no mandatory paid dependencies. Document any device/browser combinations not tested.
 - The player can identify and capture a simulated threat, deliver it to the manager and receive the appropriate response item.
 - The game records the original infected cubicle even if the threat moves; applying the response elsewhere does not incorrectly complete the mission.
 - STIX documentation and TAXII sharing are distinct interactive learning steps with accurate feedback.
@@ -230,3 +230,4 @@ After explicit implementation authorization, do not merely describe how to build
 - v1.4: Approved Office Exploration visual concept as the primary navigable gameplay environment, with elevated isometric-style office presentation; exact layout and rendering implementation remain open.
 - v1.5: Added dual-perspective gameplay: third-person office exploration and first-person active missions; proposed automatic transitions and persistent mission state across views.
 - v1.6: Seven escalating missions (4–10 questions, 49 total), correct-answer scoring, cross-platform mobile-friendly 2D open-source requirements; retained third-person exploration and first-person mission views using 2D artwork.
+- v1.7: Web browser is the sole delivery platform; retain responsive mobile and desktop browser play, 2D graphics and all prior gameplay requirements. Exclude native and installable app packages.
