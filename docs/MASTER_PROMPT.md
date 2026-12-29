@@ -1,5 +1,5 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 1.2 | Collaborative Design Template | 2026-12-17**
+**Version 1.3 | Collaborative Design Template | 2026-12-28**
 
 **Status:** Requirements gathering. Do not begin implementation until the team explicitly authorizes it.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
@@ -13,7 +13,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 ## 2. Game Vision
 
 - **Game title:** Cyber Clue Hunt.
-- **Game concept:** Third-person interactive office investigation game. The player explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
+- **Game concept:** Third-person interactive office investigation game. The player selects one of five playable main characters and explores cubicles, identifies and captures simulated malware, delivers it to a manager, receives an antivirus or other appropriate response item, and returns to the original affected cubicle to resolve the incident.
 - **Purpose of the game:** Teach cyber threat detection and the distinction between STIX and TAXII through meaningful interaction.
 - **Target audience:** Adults, cybersecurity beginners, students and professionals; no prior cybersecurity knowledge required.
 - **Game genre:** Educational, third-person investigation, hidden-object and capture-based mission game.
@@ -24,8 +24,8 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 
 ## 3. Scope and Game Mechanics
 
-- **How the game begins:** Proposed: spawn in an office with a brief objective and intuitive movement/interact instructions.
-- **Core gameplay loop (required):** Explore office -> inspect a cubicle or its graph/monitor -> identify suspicious malware -> chase/capture the visual threat -> deliver it to the manager -> perform a simplified STIX documentation and TAXII sharing step -> receive antivirus/response item -> return to the original affected location -> apply the response and complete the mission.
+- **How the game begins:** Required: present a character selection screen with exactly five playable main characters before the office missions begin. The player chooses one character to control in third person. Proposed: then spawn in the office with a brief objective and intuitive movement/interact instructions.
+- **Core gameplay loop (required):** Choose one of five main characters -> explore office -> inspect a cubicle or its graph/monitor -> identify suspicious malware -> chase/capture the visual threat -> deliver it to the manager -> perform a simplified STIX documentation and TAXII sharing step -> receive antivirus/response item -> return to the original affected location -> apply the response and complete the mission.
 - **Player actions and controls:** Required: control a visible third-person character, move between cubicles, inspect clues, capture/collect malware, interact with manager, carry response item and remediate the correct workstation. Proposed desktop controls: WASD/arrow keys, a single interact key or click, contextual prompts. Exact bindings TBD.
 - **Rules:** The captured entity is a fictional representation, not real malware. Capture alone does not complete a mission. Remember the original infected cubicle even if the threat moves elsewhere; the matching response must be applied there. STIX describes intelligence and TAXII exchanges it; neither is a type of malware nor an antivirus. Provide clear feedback for invalid interactions and allow correction.
 - **Challenges or obstacles:** Different cubicle missions; malware may bounce or move between cubicles. Graphs/monitors may display indicators or suspicious activity. Players distinguish suspicious clues from harmless distractions. Threat movement and challenge complexity should remain approachable.
@@ -34,9 +34,15 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Winning conditions:** Resolve assigned incidents by completing the required capture/report/response/return loop.
 - **Losing conditions:** TBD; proposed no permanent failure or harsh time limit in the MVP, with retries after mistakes.
 - **Replayability:** Proposed restart and optional randomized clue placement or threat routes.
-- **Mandatory features (P0):** Third-person character and office movement; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
+- **Mandatory features (P0):** Exactly five selectable playable main characters and a functional character selection screen; third-person character and office movement; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
 - **Optional features (P1):** Hints, additional malware varieties, richer animations, scoring/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
 - **Features explicitly excluded:** Passive-only learning; quiz-only gameplay; juvenile presentation; unnecessary complexity; paid dependencies; real malicious code or live threat transmission. Proposed MVP exclusions: multiplayer, accounts, external services, online leaderboards and large additional maps.
+
+### Character selection
+
+- **Required:** Exactly five distinct main characters are playable. All five must be available at the start, and the selected character must be visibly represented during office exploration and interactions.
+- **Proposed MVP:** All five share movement, capture mechanics, mission access and educational objectives. Different appearances and optional role-themed identities provide variety without requiring separate campaigns or abilities. Allow players to return to character selection when restarting a new game.
+- **TBD:** Names, individual appearances, backgrounds, roles and whether characters have unique abilities. Do not treat proposed character details as approved requirements.
 
 ### Educational implementation
 
@@ -50,9 +56,9 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Art style:** Adult-friendly, polished, slightly stylized; simple readable objects and threats. Proposed isometric or elevated third-person view (not yet a fixed camera or 3D requirement).
 - **Theme and atmosphere:** Modern office cybersecurity investigation; professional yet playful.
 - **Color palette:** Proposed charcoal, midnight blue, cyan, teal and amber; exact colors TBD.
-- **Characters or objects:** Visible playable cyber investigator, manager, office desks/cubicles, monitors, graphs, visible malware representations and antivirus/response items.
+- **Characters or objects:** Five visually distinguishable playable cyber investigators, manager (non-playable), office desks/cubicles, monitors, graphs, visible malware representations and antivirus/response items.
 - **Background and environment:** Navigable office containing distinct cubicle mission areas and manager station.
-- **Menus and interface:** Proposed concise mission tracker, contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
+- **Menus and interface:** Required character selection screen with five clearly identifiable options and selection confirmation. Proposed concise mission tracker, contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
 - **Animations:** Required readable movement for character and moving malware; proposed simple capture, transfer and remediation feedback.
 - **Music and sound effects:** Optional; use original or appropriately licensed assets, with mute if audio is included.
 - **Accessibility requirements:** Beginner-friendly instructions and readable UI. Proposed keyboard controls, visible focus, adequate contrast and redundant text/icons so critical states do not depend on color alone; avoid flashing effects.
@@ -63,7 +69,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Programming language:** Proposed HTML, CSS and JavaScript; choose simplest reliable solution after design approval.
 - **Game engine or framework:** TBD; prefer dependency-free implementation or a lightweight free/open-source engine if needed for third-person movement.
 - **Supported devices:** Proposed desktop/laptop first; mobile support TBD.
-- **Single-player or multiplayer:** Proposed single-player MVP.
+- **Single-player or multiplayer:** Proposed single-player MVP; selecting one of five playable characters does not imply multiplayer.
 - **Online or offline:** Proposed local/offline gameplay with optional static web hosting; no live threat service required.
 - **Save or progress tracking:** Proposed in-session mission state; persistence TBD.
 - **Performance requirements:** Responsive movement, stable interactions and reasonable performance on ordinary computers. Specific metrics TBD.
@@ -151,6 +157,7 @@ The game is considered complete when:
 
 **Additional game-specific acceptance criteria:**
 
+- Character selection offers exactly five distinct playable main characters. Each can be selected, appears correctly in gameplay, and can complete the core mission loop. Character choice does not block required educational content. Restart/new game supports selecting a different character (proposed).
 - The visible player character can navigate the office and interact with multiple cubicles.
 - Distinct cubicle missions exist, with inspectable clues and at least one moving/bouncing malware threat.
 - The player can identify and capture a simulated threat, deliver it to the manager and receive the appropriate response item.
@@ -187,3 +194,4 @@ After explicit implementation authorization, do not merely describe how to build
 - v1.0: Original collaborative design template.
 - v1.1: Adult-friendly presentation while retaining intuitive childlike search-and-find mechanics.
 - v1.2: Third-person office exploration, distinct cubicle missions, moving malware, capture/manager/antivirus/return loop, and accurate interactive STIX/TAXII integration.
+- v1.3: Added exactly five selectable playable main characters and character selection before missions; individual identities and special abilities remain open.
