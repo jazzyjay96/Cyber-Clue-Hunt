@@ -1,5 +1,5 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 1.7 | Collaborative Design Template | 2026-12-28**
+**Version 1.8 | Collaborative Design Template | 2026-12-28**
 
 **Status:** Requirements gathering. Do not begin implementation until the team explicitly authorizes it.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
@@ -34,7 +34,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Winning conditions:** Resolve assigned incidents by completing the required capture/report/response/return loop.
 - **Losing conditions:** TBD; proposed no permanent failure or harsh time limit in the MVP, with retries after mistakes.
 - **Replayability:** Proposed restart and optional randomized clue placement or threat routes.
-- **Mandatory features (P0):** Browser-only mobile-friendly 2D gameplay with free/open-source implementation; seven progressively harder missions with exactly 49 total questions, per-mission and overall correct-answer tracking; exactly five selectable playable main characters and a functional character selection screen; third-person office exploration, first-person active missions and reliable perspective transitions; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
+- **Mandatory features (P0):** Browser-only mobile-friendly 2D gameplay with free/open-source implementation; seven progressively harder missions with exactly 49 total questions, per-mission and overall correct-answer tracking; exactly five selectable playable main characters, a functional character selection screen, and character-specific ability options based on team descriptions, including three approved ability concepts unlocked after three correct answers; third-person office exploration, first-person active missions and reliable perspective transitions; multiple interactive cubicles with different missions; inspectable graphs/monitors or other clues; at least one moving/bouncing malware encounter; threat identification and capture; manager delivery; interactive, accurate STIX/TAXII learning; receiving and returning an antivirus or appropriate response item; resolution at the original affected location; clear mission feedback and completion.
 - **Optional features (P1):** Hints, additional malware varieties, richer animations, extra action-based points/achievements, sound effects, randomized clues, difficulty options, optional time pressure.
 - **Features explicitly excluded:** Passive-only learning; quiz-only gameplay; juvenile presentation; unnecessary complexity; paid dependencies; real malicious code or live threat transmission. Proposed MVP exclusions: multiplayer, accounts, external services, online leaderboards and large additional maps.
 
@@ -71,8 +71,26 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 ### Character selection
 
 - **Required:** Exactly five distinct main characters are playable. All five must be available at the start, and the selected character must be visibly represented during third-person office exploration and remain the same player identity during first-person missions.
-- **Proposed MVP:** All five share movement, capture mechanics, mission access and educational objectives. Different appearances and optional role-themed identities provide variety without requiring separate campaigns or abilities. Allow players to return to character selection when restarting a new game.
-- **TBD:** Names, individual appearances, backgrounds, roles and whether characters have unique abilities. Do not treat proposed character details as approved requirements.
+- **Required:** Translate team-provided character descriptions into distinct, practical gameplay ability options. All five characters retain access to the shared mission loop and educational objectives. Display the selected character's ability and unlock condition.
+- **Proposed MVP:** Reuse movement, capture and mission systems; keep abilities small and balanced rather than creating separate campaigns. Allow players to return to character selection when restarting a new game.
+- **TBD:** Names, individual appearances, backgrounds, roles, exact character-to-ability assignments, whether abilities are fixed or selected by players, and the remaining character abilities. Do not invent final character details.
+
+### Character ability roster (in progress)
+
+Each of the following three abilities is unlocked after three correct answers. The team is still defining the five-character roster.
+
+| Ability (working name) | Unlock | Required effect | Open details |
+|---|---|---|---|
+| Boss Distraction | 3 correct answers | Temporarily remove the boss from gameplay for exactly 10 seconds while the character continues completing tasks. | Boss identity and normal behavior, activation timing, repeat use. |
+| Mission Assistance | 3 correct answers | Provide assistance to the character in completing steps during a mission. | Type of assistance, duration, activation and repeat use. |
+| Express Delivery | 3 correct answers | Increase the character's walking speed when traveling to the manager's office. | Speed multiplier, duration, activation and repeat use. |
+| Ability 4 | TBD | Await team description. | TBD. |
+| Ability 5 | TBD | Await team description. | TBD. |
+
+- **Proposed activation and balance:** Count three distinct correctly scored questions in the current mission (not necessarily consecutive), unlock the selected ability, and show a clear ready indicator. Proposed one use per mission with a reset at the next mission; exact trigger scope and activation rules remain adjustable. Abilities must not award unearned correct answers, bypass required educational content or break mission progression.
+- **Boss Distraction proposed implementation:** Boss temporarily steps away and automatically returns after ten seconds of active gameplay. Keep essential manager reporting and response delivery accessible; do not assume the boss and the manager are separate NPCs or the same NPC until clarified.
+- **Mission Assistance proposed implementation:** Offer contextual guidance, such as highlighting the next required interaction or providing a short clue; the player still completes required questions and interactions.
+- **Express Delivery proposed implementation:** Apply a walking-speed bonus during the journey to the manager; restore normal speed upon arrival or cancellation of that journey. Ensure touch and keyboard controls work and collision rules remain valid.
 
 ### Educational implementation
 
@@ -88,7 +106,7 @@ Your mission is to design, develop, test, and deliver a complete, polished, play
 - **Color palette:** Proposed charcoal, midnight blue, cyan, teal and amber; exact colors TBD.
 - **Characters or objects:** Five visually distinguishable playable cyber investigators, manager (non-playable), office desks/cubicles, monitors, graphs, visible malware representations and antivirus/response items.
 - **Background and environment:** Required: a navigable modern office based on the Office Exploration concept, with clearly separated cubicles, walkable aisles, interactive desks/monitors, visible moving malware and a manager station. Proposed compact layout: entrance/spawn, central aisle, seven cubicle mission areas and manager office. Exact floor plan remains adjustable; seven missions are required.
-- **Menus and interface:** Required character selection screen with five clearly identifiable options and selection confirmation. Required responsive mission/question tracker and correct-answer score displays, including mission results and final score out of 49. Proposed contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
+- **Menus and interface:** Required character selection screen with five clearly identifiable options, ability descriptions and selection confirmation. Show ability unlock progress (correct answers toward three), availability and active timer when applicable. Required responsive mission/question tracker and correct-answer score displays, including mission results and final score out of 49. Proposed contextual interaction prompts, capture/inventory status, original-cubicle marker and STIX/TAXII learning panels.
 - **Animations:** Required readable movement for character and moving malware; proposed simple capture, transfer and remediation feedback.
 - **Music and sound effects:** Optional; use original or appropriately licensed assets, with mute if audio is included.
 - **Accessibility requirements:** Beginner-friendly instructions and readable UI. Proposed keyboard controls, visible focus, adequate contrast and redundant text/icons so critical states do not depend on color alone; avoid flashing effects.
@@ -187,6 +205,7 @@ The game is considered complete when:
 
 **Additional game-specific acceptance criteria:**
 
+- The three approved ability concepts unlock only after three correct answers under the finalized trigger rules. Boss Distraction lasts exactly ten seconds; Mission Assistance provides usable guidance; Express Delivery increases walking speed en route to the manager. Abilities do not change earned scores or prevent mission completion. Test each ability on desktop and mobile browsers.
 - Character selection offers exactly five distinct playable main characters. Each can be selected, appears correctly in gameplay, and can complete the core mission loop. Character choice does not block required educational content. Restart/new game supports selecting a different character (proposed).
 - The visible player character can navigate the office and interact with multiple cubicles in elevated isometric-style third person. Starting a mission switches to an eye-level first-person 2D interactive scene rather than an overhead zoom; completing/exiting a mission returns to third-person exploration under the proposed default flow. The manager and original infected workstation are reachable. Camera changes preserve selected character, inventory, mission state and location, and all required interactions work in their intended view.
 - Exactly seven distinct missions exist, with inspectable clues and at least one moving/bouncing malware threat. Mission question counts are exactly 4, 5, 6, 7, 8, 9 and 10, with increasing difficulty.
@@ -231,3 +250,4 @@ After explicit implementation authorization, do not merely describe how to build
 - v1.5: Added dual-perspective gameplay: third-person office exploration and first-person active missions; proposed automatic transitions and persistent mission state across views.
 - v1.6: Seven escalating missions (4–10 questions, 49 total), correct-answer scoring, cross-platform mobile-friendly 2D open-source requirements; retained third-person exploration and first-person mission views using 2D artwork.
 - v1.7: Web browser is the sole delivery platform; retain responsive mobile and desktop browser play, 2D graphics and all prior gameplay requirements. Exclude native and installable app packages.
+- v1.8: Added character-specific abilities derived from team descriptions; recorded Boss Distraction (10 seconds), Mission Assistance, and Express Delivery (increased walking speed to manager), each unlocked after three correct answers. Two remaining abilities and assignments are open.
