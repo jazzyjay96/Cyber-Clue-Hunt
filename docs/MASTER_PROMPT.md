@@ -1,7 +1,7 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 2.6 | Authorized Development | 2026-12-29**
+**Version 2.7 | Authorized Development | 2026-12-29**
 
-**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.6 requirements supersede conflicting earlier proposals.
+**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.7 requirements supersede conflicting earlier proposals.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
 
 ## 1. Role and Mission
@@ -160,6 +160,15 @@ All three special abilities unlock after three correct answers. The delivery tim
 - Four hearts are shared for the entire run, never replenished automatically when starting or retrying a mission. Each incorrect scored answer deducts exactly one heart in either mode; timeout deducts one heart in Timed mode. At zero, stop the entire run immediately and require a new game starting from Mission 1 with four hearts and cleared scores/progress. Show an explanation for an incorrect answer, including the fatal one.
 - Completing a mission restores one heart up to four, in either mode; reward each mission at most once per run. A less-than-perfect completed mission offers Retry Mission or Continue. Retry resets that mission's questions, evidence and timer without restoring hearts, while retaining character, style, ability, prior completed missions and highest completed score for that mission. No duplicate score or completion rewards. Perfect scores show congratulations. Preserve existing timed delivery bonus and workplace interruption rules.
 - Test all seven missions/49 questions, persistent hearts, immediate game over, restart, retry with no score/reward inflation, cable collision and recovery, both modes and existing interactions. Provide updated playable HTML and source; distinguish GitHub documentation/source commits from actual public hosting.
+
+### v2.7 revision requirements (approved; supersede earlier animation and scene proposals)
+
+- Use the team's latest reference https://webneel.com/daily/17-2d-woman-walk-cycle-animation-gif-moana as inspiration for original, relaxed everyday walking. Eliminate high knees, marching, exaggerated kick and excessive bounce. Use low foot clearance, natural stride, subtle weight shift and opposite arm swing, smooth heel-to-toe stance, and coordinated limbs. Retain both art modes, identities, outfits, and approved 2.5D approach. Do not copy proprietary animation assets.
+- Realistic setup characters must look like cohesive game characters, not magazine cutouts. Use matching full-body renderings with natural head/body proportions, consistent materials and lighting, soft shadows and subtle idle motion. Use the same body design during play, with believable neck, shoulders, torso, hips and limb proportions; retain individual faces, skin tones, hairstyles and outfit themes.
+- Make each of the 49 scored questions a distinct interactive cybersecurity event, not simply a recolored repeated scene. Change scenery, props, activity or investigation context after each answered question; connect visible evidence and events to the question. Keep feedback readable, use smooth non-flashing transitions, and preserve position, physical navigation, inventory, score, hearts, timer, mission and selected loadout. No additional scored questions.
+- Replace server-room stumble with a visible full trip-and-fall sequence when within range of the loose cable: foot catches, torso pitches forward, arms brace, character falls to floor, pushes up and stands. Approximately three seconds of movement lock; timed countdown continues. Retain evidence and hearts, avoid repeat triggers via cooldown and permit safe alternate routes. Cartoon may be expressive, Realistic uses grounded coordinated motion.
+- Retain all prior gameplay: seven missions/49 questions, four persistent hearts, wrong-answer penalties, once-per-mission recovery, optional imperfect-score retry, full restart at zero, physical evidence delivery/return, three abilities, manager dialogue, seven rotating workplace distractions, fans and optional audio, desktop and touch controls.
+- QA: verify new walk motion, realistic setup/gameplay continuity, distinct question-event progression, fall phases/recovery, and prior gameplay regression. Record limits of procedural 2.5D artwork and verification. Preserve v2.6 source in Git history; publish updated playable source and local release when tested.
 
 ## 4. Visual Design and User Experience
 
@@ -329,3 +338,5 @@ After explicit implementation authorization, do not merely describe how to build
 - v2.5: Authorized original articulated, distance-synchronized walking cycle and improved turning, stance, carry and idle transitions, inspired by the team's supplied walk-cycle reference.
 
 - v2.6: Authorized updated walking reference, server-room cable stumble hazard, persistent four-heart run health, wrong-answer penalties, mission completion recovery and optional imperfect-score retries.
+
+- v2.7: Authorized low-knee natural walking, cohesive realistic full-body character rendering in setup and gameplay, distinctive interactive question events, and full cable trip/fall/stand recovery.
