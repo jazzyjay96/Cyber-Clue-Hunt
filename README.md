@@ -76,6 +76,11 @@ No additional special abilities are planned. All 15 character/ability combinatio
 
 Original articulated 2.5D walking, alternating limbs, knee/elbow flexion, grounded feet, direction changes and carrying poses in both styles. Retain all v2.4 gameplay and the original character designs. The walk-cycle reference is inspiration, not a licensed game asset.
 
+## Approved v2.6 revision
+
+- Refine original articulated 2.5D walking using the specified anime walk-cycle reference; visible server-room cable with a two-second stumble and safe recovery.
+- Four hearts persist across the entire run. Wrong scored answers and timed timeouts each cost one; completion restores one, capped at four and once per mission. Zero hearts ends the run. Imperfect mission results may be retried, preserving health and the best completed score, without farming rewards.
+
 ## Project goals
 
 - Make cybersecurity approachable for adults, students and beginners without childish presentation.
@@ -86,7 +91,7 @@ Original articulated 2.5D walking, alternating limbs, knee/elbow flexion, ground
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v2.5)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v2.6)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
@@ -96,7 +101,7 @@ Web browser delivery is required, with responsive 2D gameplay on mobile phones, 
 
 ## Getting started
 
-Open the standalone HTML build provided by the project developer in a compatible browser. The v2.5 requirements are saved in this repository; game source publication and hosted deployment must be verified separately.
+Open the standalone HTML build provided by the project developer in a compatible browser. The v2.6 requirements are saved in this repository; game source publication and hosted deployment must be verified separately.
 
 ## Collaboration
 
