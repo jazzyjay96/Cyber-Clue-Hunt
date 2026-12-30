@@ -1,7 +1,7 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 2.4 | Authorized Development | 2026-12-29**
+**Version 2.5 | Authorized Development | 2026-12-29**
 
-**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.4 requirements supersede conflicting earlier proposals.
+**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.5 requirements supersede conflicting earlier proposals.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
 
 ## 1. Role and Mission
@@ -145,6 +145,13 @@ All three special abilities unlock after three correct answers. The delivery tim
 - Replace the octopus distraction with rotating realistic workplace interruptions: chatty coworker, supervisor request, printer help, curious coworker, meeting request, forgotten password and office gossip. Exactly one interruption at a time; cycle all seven, with varied dialogue and choices. The player must select a response before the interruption is dismissed; professional deferrals/referrals allow continued work, chat costs a proposed five seconds in timed mode, and no extra question affects the 49-point score. No countdown penalty in untimed mode. Keep interruption frequency fair and prevent stacked dialogs. Manager remains helpful, separate from distractors.
 - Retain the Boss Distraction ability name and 3-correct-answer unlock; redirect the active distractor to a plausible office task/phone call for 10 seconds instead of removing an NPC. All normal interruptions require a choice; this ability creates a protected window. No forced teleportation or extra lives lost for dialogue.
 - QA: test full-body selection, 2.5D movement, fan rendering/audio toggle, all 49 distinct scenario IDs and transitions, manager proximity/handoff, all seven interruption types and mandatory responses, no overlap, ability cooldown, timers, scoring, physical return, keyboard/touch and browser layout. Disclose any simplified art/animation or incomplete tests. Deliver standalone playable HTML, source archive, commit the actual release where possible, and provide a verified public launch URL only if hosting is enabled.
+
+### v2.5 revision requirements (approved)
+
+- Improve full-body 2.5D walking using the team's supplied front/side walk-cycle reference and https://webneel.com/human-walk-cycle-animation-gif-files-animators as inspiration. Create original animation, not copies of the reference assets.
+- Preserve the five character identities, matching outfits and visual modes. Use an articulated gait with opposite arm and leg movement, bent knees/elbows, controlled foot lift, grounded stance, heel/toe roll, subtle pelvis/shoulder movement and smooth direction changes. Movement-driven phase should reduce foot sliding and remain synchronized with normal and Express Delivery speeds.
+- Animate standing-to-walking-to-standing transitions; show carried evidence or response equipment with constrained arms rather than swinging occupied hands. Preserve existing physical navigation and mission state. Apply equivalent natural motion to moving human NPCs; stationary dialogue characters may use subtle idle/gesture motion.
+- Retain browser-only 2.5D rather than introducing a full 3D engine; disclose procedural rig limitations and any artwork compromises. Preserve all v2.4 mechanics and verify all seven missions and 49 questions, both modes, movement, carry and interruptions, timing and mobile layout.
 
 ## 4. Visual Design and User Experience
 
@@ -310,3 +317,5 @@ After explicit implementation authorization, do not merely describe how to build
 - v2.3: Authorized revised playable build; restored character continuity, smoother non-pixelated art in both styles, expanded office and cables, physical evidence transport, active boss patrol and decoy distraction.
 
 - v2.4: Authorized full-body 2.5D character presentation and natural movement, original cartoon continuity, animated server cooling, 49 scenario variations, interactive human manager, and seven cycling mandatory-choice workplace distractions replacing the octopus.
+
+- v2.5: Authorized original articulated, distance-synchronized walking cycle and improved turning, stance, carry and idle transitions, inspired by the team's supplied walk-cycle reference.
