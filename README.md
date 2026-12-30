@@ -1,6 +1,6 @@
 # Cyber Clue Hunt
 
-Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. It is currently in collaborative design.
+Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. Implementation is authorized; a revised local browser build is in development.
 
 ## Game concept
 
@@ -11,10 +11,10 @@ The core mission loop is:
 1. Select Cartoon or Realistic mode, one of five main characters, any one of three special abilities and Timed or Untimed mode; explore the office in third person.
 2. Enter a cubicle mission and transition to an eye-level first-person 2D scene.
 3. Inspect network graphs or workstation clues, follow suspicious activity and capture the simulated malware while avoiding distractions from an eccentric octopus-inspired boss.
-4. Deliver the captured threat to the manager.
+4. Walk to the physical evidence case, pick it up, carry it through the office and hand it to the manager.
 5. Document the threat using a simplified STIX intelligence card and simulate sharing that intelligence via TAXII.
 6. Receive an antivirus or appropriate response item.
-7. Return to the original affected cubicle or linked workstation and apply the response to resolve the incident.
+7. Physically carry the response back to the original affected workstation and apply it; no teleportation.
 8. Return to third-person office exploration when the mission ends (proposed default).
 
 ## Mission progression and scoring
@@ -52,12 +52,18 @@ Proposed adult investigator roster: Dex Carter (security analyst), Roxie Volt (i
 
 All five playable characters can independently select any one of the three approved special abilities at game setup. No ability is tied to a specific character. Each unlocks after three correct answers:
 
-- **Boss Distraction:** Temporarily remove the boss for 10 seconds while tasks continue.
+- **Boss Distraction:** Place a decoy to redirect the patrolling boss for 10 seconds; evade it while carrying items.
 - **Mission Assistance:** Receive assistance completing mission steps.
 - **Express Delivery:** Gain increased walking speed when traveling to the manager's office.
 
 
 No additional special abilities are planned. All 15 character/ability combinations are valid. All characters retain access to the same educational missions and scoring system.
+
+## v2.3 revision
+
+- Smooth non-pixelated cartoon and realistic environments, consistent character identities, visible workstation cables and expanded office with non-mission cubicles.
+- Continuous walking with camera follow, physical evidence pickup and transport, proximity-gated handoffs, return to the original workstation.
+- Active octopus patrol and pursuit, temporary movement interference, player-placed 10-second decoy. All seven missions and 49 questions remain.
 
 ## Project goals
 
@@ -69,17 +75,17 @@ No additional special abilities are planned. All 15 character/ability combinatio
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v2.2)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v2.3)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
-**Requirements gathering — no playable build has been published yet.**
+**Implementation authorized — browser builds are being prepared locally; no GitHub Pages deployment is confirmed.**
 
-Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: player-selectable retro cartoon or realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, final character artwork and proposed identities, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. Development will begin after explicit team authorization.
+Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: player-selectable retro cartoon or realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, final character artwork and proposed identities, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. The team has authorized implementation.
 
 ## Getting started
 
-This repository is currently a project foundation. Launch, gameplay, testing and deployment instructions will be added when a playable build is available.
+Open the standalone HTML build provided by the project developer in a compatible browser. The v2.3 requirements are saved in this repository; game source publication and hosted deployment must be verified separately.
 
 ## Collaboration
 
