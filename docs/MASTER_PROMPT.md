@@ -1,7 +1,7 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 2.5 | Authorized Development | 2026-12-29**
+**Version 2.6 | Authorized Development | 2026-12-29**
 
-**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.5 requirements supersede conflicting earlier proposals.
+**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.6 requirements supersede conflicting earlier proposals.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
 
 ## 1. Role and Mission
@@ -152,6 +152,14 @@ All three special abilities unlock after three correct answers. The delivery tim
 - Preserve the five character identities, matching outfits and visual modes. Use an articulated gait with opposite arm and leg movement, bent knees/elbows, controlled foot lift, grounded stance, heel/toe roll, subtle pelvis/shoulder movement and smooth direction changes. Movement-driven phase should reduce foot sliding and remain synchronized with normal and Express Delivery speeds.
 - Animate standing-to-walking-to-standing transitions; show carried evidence or response equipment with constrained arms rather than swinging occupied hands. Preserve existing physical navigation and mission state. Apply equivalent natural motion to moving human NPCs; stationary dialogue characters may use subtle idle/gesture motion.
 - Retain browser-only 2.5D rather than introducing a full 3D engine; disclose procedural rig limitations and any artwork compromises. Preserve all v2.4 mechanics and verify all seven missions and 49 questions, both modes, movement, carry and interruptions, timing and mobile layout.
+
+### v2.6 revision requirements (approved; supersede older lives/retry rules)
+
+- Use the specific team-supplied walk-cycle reference https://webneel.com/daily/1-2d-boy-walk-cycle-animation-chinese-anime-manga-gif for fluid, connected full-body movement. Create original animations, retain original character identities and the approved 2.5D renderer in both modes; do not copy the GIF.
+- Add a visible loose server-room network cable extending into a navigable aisle. Passing within its hazard radius causes a stumble and balance-recovery animation and approximately two seconds of movement interruption. Preserve carried items, health and objective; allow rerouting and a cooldown that prevents continuous retriggering. Works in both modes.
+- Four hearts are shared for the entire run, never replenished automatically when starting or retrying a mission. Each incorrect scored answer deducts exactly one heart in either mode; timeout deducts one heart in Timed mode. At zero, stop the entire run immediately and require a new game starting from Mission 1 with four hearts and cleared scores/progress. Show an explanation for an incorrect answer, including the fatal one.
+- Completing a mission restores one heart up to four, in either mode; reward each mission at most once per run. A less-than-perfect completed mission offers Retry Mission or Continue. Retry resets that mission's questions, evidence and timer without restoring hearts, while retaining character, style, ability, prior completed missions and highest completed score for that mission. No duplicate score or completion rewards. Perfect scores show congratulations. Preserve existing timed delivery bonus and workplace interruption rules.
+- Test all seven missions/49 questions, persistent hearts, immediate game over, restart, retry with no score/reward inflation, cable collision and recovery, both modes and existing interactions. Provide updated playable HTML and source; distinguish GitHub documentation/source commits from actual public hosting.
 
 ## 4. Visual Design and User Experience
 
@@ -319,3 +327,5 @@ After explicit implementation authorization, do not merely describe how to build
 - v2.4: Authorized full-body 2.5D character presentation and natural movement, original cartoon continuity, animated server cooling, 49 scenario variations, interactive human manager, and seven cycling mandatory-choice workplace distractions replacing the octopus.
 
 - v2.5: Authorized original articulated, distance-synchronized walking cycle and improved turning, stance, carry and idle transitions, inspired by the team's supplied walk-cycle reference.
+
+- v2.6: Authorized updated walking reference, server-room cable stumble hazard, persistent four-heart run health, wrong-answer penalties, mission completion recovery and optional imperfect-score retries.
