@@ -1,7 +1,7 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 2.7 | Authorized Development | 2026-12-29**
+**Version 2.8 | Authorized Development | 2026-12-30**
 
-**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.7 requirements supersede conflicting earlier proposals.
+**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.8 requirements supersede conflicting earlier proposals.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
 
 ## 1. Role and Mission
@@ -350,3 +350,7 @@ After explicit implementation authorization, do not merely describe how to build
 - v2.7: Authorized low-knee natural walking, cohesive realistic full-body character rendering in setup and gameplay, distinctive interactive question events, and full cable trip/fall/stand recovery.
 
 - v2.7: Relaxed walking, cohesive realistic character bodies, distinct question events and full cable fall/recovery.
+
+### v2.8 — Realistic home-screen selection (latest approved)
+
+The Realistic Mode setup screen displays each of the five original intact character images directly, without a separately rendered or attached body. Retain the original image aspect ratio, identities, card selection behavior and responsive layout. This supersedes the v2.7 rigged full-body setup preview only. Cartoon Mode, gameplay character models, walking/fall animations, in-game identity display and all gameplay rules remain unchanged. Chromium checks passed original image loading, all five selections, starting both modes, retained in-game rig, mobile layout and no JavaScript exceptions.
