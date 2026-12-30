@@ -89,6 +89,10 @@ Original articulated 2.5D walking, alternating limbs, knee/elbow flexion, ground
 - Full three-second cable trip, fall, bracing and standing recovery without losing hearts or inventory.
 - All v2.6 mechanics remain. Requirements approved; playable v2.7 release must be verified separately.
 
+## Approved v2.7 revisions
+
+Relaxed low-knee walking, cohesive realistic character bodies and selection, distinct question events, and full cable fall/recovery. Implementation pending verification.
+
 ## Project goals
 
 - Make cybersecurity approachable for adults, students and beginners without childish presentation.
