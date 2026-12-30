@@ -1,7 +1,7 @@
 # MASTER GAME DEVELOPMENT PROMPT
-**Version 2.8 | Authorized Development | 2026-12-30**
+**Version 2.11 | Authorized Development | 2026-12-30**
 
-**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.8 requirements supersede conflicting earlier proposals.
+**Status:** Implementation authorized. The team has requested a revised playable browser build. The latest approved v2.11 requirements supersede conflicting earlier proposals.
 **Interpretation:** Required = confirmed by the team; proposed = recommended but adjustable; TBD = not decided. Optional features must not delay the minimum playable release.
 
 ## 1. Role and Mission
@@ -354,3 +354,7 @@ After explicit implementation authorization, do not merely describe how to build
 ### v2.8 — Realistic home-screen selection (latest approved)
 
 The Realistic Mode setup screen displays each of the five original intact character images directly, without a separately rendered or attached body. Retain the original image aspect ratio, identities, card selection behavior and responsive layout. This supersedes the v2.7 rigged full-body setup preview only. Cartoon Mode, gameplay character models, walking/fall animations, in-game identity display and all gameplay rules remain unchanged. Chromium checks passed original image loading, all five selections, starting both modes, retained in-game rig, mobile layout and no JavaScript exceptions.
+
+### v2.11 — Approved full-body realistic investigators and visibility fix
+
+Use the approved integrated original full-body realistic artwork in gameplay for all five investigators, not a cropped profile photo attached to a separately drawn body. Keep original main-screen portraits intact. Use lightweight 2.5D textured animation with the head, neck, and torso kept together and lower-body movement, fall and recovery; no claim of fully rigged 3D. Ensure each selected character's texture is defined in the office SVG and referenced by its renderer. Preserve Cartoon Mode and existing mission mechanics. Focused Chromium checks verified all five texture references, nonzero rendered dimensions, walking and falling poses, and Cartoon Mode launch without JavaScript errors. Full mission regression was not rerun.
