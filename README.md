@@ -95,13 +95,13 @@ Read the [Master Game Development Prompt (v2.6)](docs/MASTER_PROMPT.md) for the 
 
 ## Development status
 
-**Implementation authorized — browser builds are being prepared locally; no GitHub Pages deployment is confirmed.**
+**v2.6 playable browser release committed on main. Public GitHub Pages deployment is not confirmed.**
 
 Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: player-selectable retro cartoon or realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, final character artwork and proposed identities, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. The team has authorized implementation.
 
 ## Getting started
 
-Open the standalone HTML build provided by the project developer in a compatible browser. The v2.6 requirements are saved in this repository; game source publication and hosted deployment must be verified separately.
+Open or download [index.html](index.html), the complete self-contained v2.6 HTML/CSS/JavaScript game with embedded original assets. It runs locally in a compatible browser without installation. For a public website, enable GitHub Pages in Settings → Pages → Deploy from a branch → main → / (root) → Save. The expected Pages URL is https://jazzyjay96.github.io/Cyber-Clue-Hunt/ once GitHub successfully deploys it. This URL has not yet been verified live. Automated Chromium regression tests passed all seven missions and 49 questions, both visual styles, all five character movement rigs, persistent hearts, retry score/reward integrity, full restart and cable stumble/avoidance. The walk cycle is an original procedural refinement; the linked animated GIF could not be previewed directly.
 
 ## Collaboration
 
