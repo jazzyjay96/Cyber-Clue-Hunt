@@ -1,6 +1,6 @@
 # Cyber Clue Hunt
 
-Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. Implementation is authorized; a revised local browser build is in development.
+Cyber Clue Hunt is an adult-friendly, browser-only 2D dual-perspective educational cybersecurity game that combines the intuitive simplicity of search-and-find puzzles with interactive office-based incident response. The current playable release is v2.8, committed to main.
 
 ## Game concept
 
@@ -107,7 +107,7 @@ Read the [Master Game Development Prompt (v2.7)](docs/MASTER_PROMPT.md) for the 
 
 ## Development status
 
-**v2.7 playable browser release committed on main. Public GitHub Pages deployment is not confirmed.**
+**v2.8 playable browser release committed on main. Public GitHub Pages deployment is not confirmed.**
 
 Web browser delivery is required, with responsive 2D gameplay on mobile phones, tablets and computers using compatible browsers, touch and keyboard/mouse controls. No native apps, app-store releases or installable packages are planned. Free/open-source development technologies remain required; HTML5 is proposed. The Office Exploration visual direction is approved: player-selectable retro cartoon or realistic, movie-like 2D office, data center and server room scenes, with isometric-style third-person exploration and eye-level first-person interactive missions. Seven missions and correct-answer tracking are required. The exact framework, controls, question content, final character artwork and proposed identities, delivery bonus duration, exact timer increments and life-loss rules, and other implementation details remain open. The team has authorized implementation.
 
@@ -126,3 +126,7 @@ Project code and original materials are licensed under the [MIT License](LICENSE
 ## v2.7 release verification
 
 The exact standalone playable game is [index.html](index.html), blob `72d5cdbc8949f29294d6a1695e6ade4c851ce793`. Chromium automated checks passed all seven missions, a 49/49 score, 49 distinct question events and evidence displays, seven workplace interruptions, physical collection and manager handoff routes, persistent hearts/retries/restart, full three-second cable fall/recovery and avoidance in both modes, timed rewards/penalties, keyboard input and mobile-width layout. Simulation tests suppress repeated redraws during long routes; a manual playthrough remains useful. The realistic character renderer is an original shaded 2.5D rig with retained face textures, not full 3D photorealism. The exact animation reference GIF was not directly previewable. Public Pages deployment could not be verified.
+
+## v2.8 release — December 30, 2026
+
+Realistic home-screen selection now uses the five original intact character pictures, rather than animated body previews. Gameplay models, Cartoon Mode and mission mechanics remain unchanged. The standalone build is [index.html](index.html), verified blob `e955feb3eaf986736cbf65b30a6d73fcbc239a3a`. Focused Chromium tests passed all five image loads and selections, starting both modes, retention of the gameplay rig, mobile-width layout and no JavaScript exceptions. Full mission regression was not rerun for this setup-only update. Public GitHub Pages deployment is not verified.
