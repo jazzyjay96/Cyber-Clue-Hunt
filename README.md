@@ -10,7 +10,7 @@ The core mission loop is:
 
 1. Select Cartoon or Realistic mode, one of five main characters, any one of three special abilities and Timed or Untimed mode; explore the office in third person.
 2. Enter a cubicle mission and transition to an eye-level first-person 2D scene.
-3. Inspect network graphs or workstation clues, follow suspicious activity and capture the simulated malware while avoiding distractions from an eccentric octopus-inspired boss.
+3. Inspect network graphs or workstation clues, follow suspicious activity and capture the simulated malware while avoiding distractions from an rotating human workplace distractions.
 4. Walk to the physical evidence case, pick it up, carry it through the office and hand it to the manager.
 5. Document the threat using a simplified STIX intelligence card and simulate sharing that intelligence via TAXII.
 6. Receive an antivirus or appropriate response item.
@@ -37,7 +37,7 @@ Each mission increases in conceptual difficulty. Track correct answers per missi
 ## Mission timers, boss and lives
 
 - Timed or Untimed mode is selectable. The first timed mission lasts three minutes, subsequent missions have increasing time budgets, and the seventh/final boss mission lasts 7–10 minutes. Exact increments are adjustable.
-- A recurring eccentric boss (octopus-inspired concept) distracts players during missions.
+- Seven rotating workplace interruptions (one at a time) require the player to choose a response before continuing.
 - Players start with four lives and can never exceed four. Completing a task within its allotted time earns one extra life, capped at four. Exact timeout penalties and task granularity remain design decisions.
 
 Every character earns extra time for qualifying item deliveries to the manager in Timed mode, regardless of ability or correct-answer count. The bonus amount remains adjustable. Untimed mode has no countdown.
@@ -52,18 +52,25 @@ Proposed adult investigator roster: Dex Carter (security analyst), Roxie Volt (i
 
 All five playable characters can independently select any one of the three approved special abilities at game setup. No ability is tied to a specific character. Each unlocks after three correct answers:
 
-- **Boss Distraction:** Place a decoy to redirect the patrolling boss for 10 seconds; evade it while carrying items.
+- **Boss Distraction:** Redirect the distracting coworker to a plausible office task for 10 seconds.
 - **Mission Assistance:** Receive assistance completing mission steps.
 - **Express Delivery:** Gain increased walking speed when traveling to the manager's office.
 
 
 No additional special abilities are planned. All 15 character/ability combinations are valid. All characters retain access to the same educational missions and scoring system.
 
-## v2.3 revision
+## v2.3 foundation
 
 - Smooth non-pixelated cartoon and realistic environments, consistent character identities, visible workstation cables and expanded office with non-mission cubicles.
 - Continuous walking with camera follow, physical evidence pickup and transport, proximity-gated handoffs, return to the original workstation.
-- Active octopus patrol and pursuit, temporary movement interference, player-placed 10-second decoy. All seven missions and 49 questions remain.
+- Human workplace interruptions replace the octopus in v2.4. All seven missions and 49 questions remain.
+
+## Approved v2.4 additions
+
+- Full-body character selection and original 2.5D character art/movement in both styles; animated cooling fans and optional ambient audio.
+- 49 distinct contextual question scenes; no changes to scored question counts or physical navigation state.
+- Interactive human manager with face, dialogue, and evidence/response handoff stages.
+- Seven cycling human distractions with mandatory dialogue responses, one at a time, replacing the octopus. Optional chat costs time only in Timed mode; interruptions are not scored.
 
 ## Project goals
 
