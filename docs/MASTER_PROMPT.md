@@ -170,6 +170,14 @@ All three special abilities unlock after three correct answers. The delivery tim
 - Retain all prior gameplay: seven missions/49 questions, four persistent hearts, wrong-answer penalties, once-per-mission recovery, optional imperfect-score retry, full restart at zero, physical evidence delivery/return, three abilities, manager dialogue, seven rotating workplace distractions, fans and optional audio, desktop and touch controls.
 - QA: verify new walk motion, realistic setup/gameplay continuity, distinct question-event progression, fall phases/recovery, and prior gameplay regression. Record limits of procedural 2.5D artwork and verification. Preserve v2.6 source in Git history; publish updated playable source and local release when tested.
 
+### v2.7 approved revisions
+
+- Use https://webneel.com/daily/17-2d-woman-walk-cycle-animation-gif-moana as inspiration for original relaxed walking, low foot clearance, no high knees, subtle arm swing and grounded weight transfer.
+- Realistic selection and gameplay use cohesive full-body character rendering, natural proportions, integrated lighting and shadows; preserve identities and outfits.
+- Every answered question transitions to a distinct contextual interactive cybersecurity event with scenery, props or activity changes; retain mission state.
+- Visible server cable causes a full forward trip, floor contact and standing recovery over approximately three seconds, with no heart loss or dropped items. Timer continues, cooldown prevents repeat falls.
+- Preserve all v2.6 mechanics and test before release.
+
 ## 4. Visual Design and User Experience
 
 - **Art style:** Required visual direction: the earlier Office Exploration concept (stylized modern office cubicles, desks and computer monitors, with an elevated isometric-style third-person view and visible playable character during exploration, and a first-person eye-level view during missions). Adult-friendly, polished and readable, with player-selectable Cartoon and Realistic modes. Use 2D artwork for both views: an elevated/isometric-style office map and eye-level interactive mission scenes. First-person means viewing through the character's eyes, not simply zooming the overhead map; no full 3D rendering is required.
@@ -340,3 +348,5 @@ After explicit implementation authorization, do not merely describe how to build
 - v2.6: Authorized updated walking reference, server-room cable stumble hazard, persistent four-heart run health, wrong-answer penalties, mission completion recovery and optional imperfect-score retries.
 
 - v2.7: Authorized low-knee natural walking, cohesive realistic full-body character rendering in setup and gameplay, distinctive interactive question events, and full cable trip/fall/stand recovery.
+
+- v2.7: Relaxed walking, cohesive realistic character bodies, distinct question events and full cable fall/recovery.
