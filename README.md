@@ -81,6 +81,14 @@ Original articulated 2.5D walking, alternating limbs, knee/elbow flexion, ground
 - Refine original articulated 2.5D walking using the specified anime walk-cycle reference; visible server-room cable with a two-second stumble and safe recovery.
 - Four hearts persist across the entire run. Wrong scored answers and timed timeouts each cost one; completion restores one, capped at four and once per mission. Zero hearts ends the run. Imperfect mission results may be retried, preserving health and the best completed score, without farming rewards.
 
+## Approved v2.7 revision
+
+- Relaxed low-knee everyday walking, subtle arm/hip motion, grounded feet and original 2.5D rendering.
+- Cohesive realistic full-body characters in setup and gameplay, with matching proportions and lighting rather than cutout portraits.
+- Distinct contextual interactive event for each of 49 questions, preserving game state and physical navigation.
+- Full three-second cable trip, fall, bracing and standing recovery without losing hearts or inventory.
+- All v2.6 mechanics remain. Requirements approved; playable v2.7 release must be verified separately.
+
 ## Project goals
 
 - Make cybersecurity approachable for adults, students and beginners without childish presentation.
@@ -91,7 +99,7 @@ Original articulated 2.5D walking, alternating limbs, knee/elbow flexion, ground
 
 ## Design documentation
 
-Read the [Master Game Development Prompt (v2.6)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
+Read the [Master Game Development Prompt (v2.7)](docs/MASTER_PROMPT.md) for the complete eleven-section design template, confirmed requirements, proposed decisions, scope priorities and acceptance criteria.
 
 ## Development status
 
